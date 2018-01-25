@@ -1,5 +1,4 @@
-# Contributing
-- All contributions are welcome!
+All contributions are welcome!
 
 ## Contributing Code and Docs
 ### Style Guidelines
