@@ -1,7 +1,4 @@
-# Welcome to the **Messages** Wiki!
-
-## TODO List
-This is a just some items that I would like the package to be able to do; however, please feel free to add features that are not on this list!
+These are just some items that I would like the package to be able to do; however, please feel free to add features that are not on this list!
 
 ### General:
 1.  Create a nice logo that captures the intent of the package: messages via python.
