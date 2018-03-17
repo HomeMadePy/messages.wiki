@@ -1,6 +1,8 @@
 All contributions are welcome!
 
 ## Contributing Code and Docs
+- Please join the [Messages Slack Team](https://messages-py.herokuapp.com/) to discuss adding to the project so duplicate work is not created by other contributors.
+
 ### Style Guidelines
 
 - Fork the repository and create a branch to add your contributions.
