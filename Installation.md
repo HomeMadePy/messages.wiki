@@ -1,0 +1,10 @@
+Messages is **Python3 ONLY!**
+
+Simply install by:
+```
+$ pip install messages
+```
+
+# Notes
+The following are notes that may be pertinent to your understanding of various installation dependencies.
+* [jsonconfig](https://github.com/json-transformations/jsonconfig) is a package written to make reading/writing configuration files easy.  This package will be used to save user-defined parameters and account information to make sending messages easier since fewer arguments will need to be specified for message creation.  All credentials, such as passwords, API keys, etc. are saved via your system's resident _keyring_ backend, with **Linux** defaulting to [SecretStorage](https://github.com/mitya57/secretstorage).
