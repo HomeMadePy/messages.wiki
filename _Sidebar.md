@@ -7,6 +7,7 @@
 * [Configuration](https://github.com/trp07/messages/wiki/Configuration)
 * Usage
   * [Command-Line Interface](https://github.com/trp07/messages/wiki/CLI)
+  * [Simplified API](https://github.com/trp07/messages/wiki/API)
   * [Email](https://github.com/trp07/messages/wiki/Email)
   * [Twilio](https://github.com/trp07/messages/wiki/Twilio)
   * Slack
