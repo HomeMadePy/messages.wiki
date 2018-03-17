@@ -1,4 +1,4 @@
-* [About](https://github.com/trp07/messages/wiki/About)
+* [About](https://github.com/trp07/messages/wiki)
 * [Contributing](https://github.com/trp07/messages/wiki/Contributing)
 * [Todo List](https://github.com/trp07/messages/wiki/Todo)
 * Design
