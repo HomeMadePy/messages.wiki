@@ -5,4 +5,4 @@ Welcome to the **messages** wiki!
 * This project is intended to be **community-driven** and a great way to learn about software engineering processes.
 * All contributors will be welcomed regardless of experience level!
 
-Join the conversation in the [**Messages** Slack Team](https://messages-py.slack.com).
+Join the conversation in the [**Messages** Slack Team](https://messages-py.herokuapp.com/).
