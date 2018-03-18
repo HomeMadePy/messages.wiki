@@ -2,7 +2,7 @@
 - This page shows a high-level overview of how the **messages** package works
 
 ## Class Diagram
-- in progress...
+![](https://github.com/trp07/messages/blob/master/docs/uml/class_diagram.png)
 
 ## Sequence Diagram 
 - in progress...
