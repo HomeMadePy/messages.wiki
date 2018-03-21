@@ -21,7 +21,7 @@ Win 7+ (not roaming):
 C:\Users\<user>\AppData\Local\messages
 ```
 
-## Config file contents
+## Config File Contents
 A typical **config.json** file may look like:
 ```
 {
@@ -48,10 +48,13 @@ In the above example, the message keyword **profile** should be set to the desir
 ## Example Usage
 The configuration feature can be invoked either through a python script/REPL session or via the CLI.
 
-### Script/REPL example
+### Script/REPL Example
 Note the use of the **profile** and **save** keyword argument.
 ```
 >>> from messages import Email
->>> e = Email(from_='me@here.com', to='you@there.com', password='p@ssw0rd', profile='YourProfileName', save=True)
->>> # at this point the config file is created and saved in the filepath specified above
+>>> e = Email(from_='me@here.com', to='you@there.com', password='p@ssw0rd',
+              profile='YourProfileName', save=True)
+>>> # at this point the config file is created and saved 
+>>> # in the filepath specified above
+>>> e.send()
 ```
