@@ -58,3 +58,10 @@ Note the use of the **profile** and **save** keyword argument.
 >>> # in the filepath specified above
 >>> e.send()
 ```
+
+Now that your parameters and credentials have been saved, future invocations are easier!
+```
+>>> from messages import Email
+>>> e = Email(to='you@there.com', profile='YourProfileName')
+>>> e.send()
+```
