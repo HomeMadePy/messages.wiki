@@ -25,10 +25,10 @@ C:\Users\<user>\AppData\Local\messages
 A typical **config.json** file may look like:
 ```
 {
-    "yourProfileName": {
+    "MyProfileName": {
         "email": {
             "server": "smtp.gmail.com",
-            "from_": "yourEmail@gmail.com",
+            "from_": "me@gmail.com",
             "port": 465
         },
         "twilio": {
@@ -53,7 +53,7 @@ Note the use of the **profile** and **save** keyword argument.
 ```
 >>> from messages import Email
 >>> e = Email(from_='me@here.com', to='you@there.com', password='p@ssw0rd',
-              profile='YourProfileName', save=True)
+              profile='MyProfileName', save=True)
 >>> # at this point the config file is created and saved 
 >>> # in the filepath specified above
 >>> e.send()
@@ -62,6 +62,19 @@ Note the use of the **profile** and **save** keyword argument.
 Now that your parameters and credentials have been saved, future invocations are easier!
 ```
 >>> from messages import Email
->>> e = Email(to='you@there.com', profile='YourProfileName')
+>>> e = Email(to='you@there.com', profile='MyProfileName')
 >>> e.send()
+```
+
+### CLI Example
+The same concepts apply to the CLI, you just have to use the command-line arguments
+
+First time use:
+```
+$ messages email -f 'me@here.com' -t 'you@there.com' -x 'p@ssw0rd' -P 'MyProfileName' -S
+```
+
+Later uses:
+```
+$ messages email -t 'you@there.com' -P 'MyProfileName'
 ```
