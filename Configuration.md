@@ -21,3 +21,24 @@ C:\Users\<user>\AppData\Roaming\messages
 Win 7+ (not roaming):
 C:\Users\<user>\AppData\Local\messages
 ```
+
+A typical **config.json** file may look like:
+```
+{
+    "yourProfileName": {
+        "email": {
+            "server": "smtp.gmail.com",
+            "from_": "yourEmail@gmail.com",
+            "port": 465
+        },
+        "twilio": {
+            "acct_sid": "AC1547383934732678...",
+            "from_": "+16195553232"
+        },
+        "slackwebhook": {
+            "url": "https://hooks.slack.com/services/ajklN/123hdhfjd5895",
+            "from_": "Your Robot"
+        }
+    }
+}
+```
