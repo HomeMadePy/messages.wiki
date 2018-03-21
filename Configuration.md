@@ -1,6 +1,5 @@
-This is page is in progress...
-
-In order to make creating messages easier, **messages** uses the [jsonconfig](https://github.com/json-transformations/jsonconfig) package to store default profile settings and credentials.  A **config.json** file is created in the following OS-specific path:
+## Config File Creation
+In order to make creating messages easier, **messages** uses the [jsonconfig](https://github.com/json-transformations/jsonconfig) package to store default profile settings and credentials.  A **config.json** file is created in the following OS-specific filepath:
 
 ```
 Mac OS X:
@@ -22,6 +21,7 @@ Win 7+ (not roaming):
 C:\Users\<user>\AppData\Local\messages
 ```
 
+## Config file contents
 A typical **config.json** file may look like:
 ```
 {
@@ -41,4 +41,17 @@ A typical **config.json** file may look like:
         }
     }
 }
+```
+
+In the above example, the message keyword **profile** should be set to the desired profile name.  **Multiple** profiles can be saved, using only the profile specified by keyword argument.  Note passwords and other secure credentials are not saved in the config file but instead are securely stored in your system's **keyring**.
+
+## Example Usage
+The configuration feature can be invoked either through a python script/REPL session or via the CLI.
+
+### Script/REPL example
+Note the use of the **profile** and **save** keyword argument.
+```
+>>> from messages import Email
+>>> e = Email(from_='me@here.com', to='you@there.com', password='p@ssw0rd', profile='YourProfileName', save=True)
+>>> # at this point the config file is created and saved in the filepath specified above
 ```
