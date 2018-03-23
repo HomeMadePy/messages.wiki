@@ -3,16 +3,9 @@ These are just some items that I would like the package to be able to do; howeve
 ### General:
 1.  Create a nice logo that captures the intent of the package: messages via python.
 2.  Create docs and examples.
-3.  Ensure the **asynchronous** event loop is robust enough to handle all types of messages and API calls.  **Messages** currently uses **gevent** to create an event loop.  If another method is better, then let's change it!
-4.  Allow users to configure server, account, passwords, etc. in a config file to make sending messages even easier by streamlining the number of args to input to each class. (jsonconfig-tool, keyring)
-5.  Commandline Interface (using Click) so messages can be sent via commandline.
-    - In process...
-6.  Improve any area in this package that can be improved, made more efficient, made more compatible, etc.
-7.  Change each message class' interface to be a bit more consistent with eachother... 
-    - such as, 
-        - Email(from_, to, subject, body, attachments, **creds, **extra_params)
-        - Twilio(from_, to, subject, body, attachments, **creds, **extra_params)
-        - SlackWebhook(from_, to, subject, body, attachments, **creds, **extra_params)
+3.  Commandline Interface (using Click) so messages can be sent via commandline.
+    - still refining...
+4.  Improve any area in this package that can be improved, made more efficient, made more compatible, etc.
 
 ### Email module:
 1.  Ensure that all file types can be attached and sent.
