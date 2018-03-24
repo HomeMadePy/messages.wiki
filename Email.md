@@ -26,7 +26,8 @@ After instantiating an Email object, using the API above, the following two meth
 The Email object can be used multiple times to send discrete emails, just modify any of the attributes and resend, for example:
 ```
 >>> from messages import Email
->>> e = Email(from_='me@here.com', to='you@there.com', subject='Message 1', profile=mySavedConfig)
+>>> e = Email(from_='me@here.com', to='you@there.com', 
+              subject='Message 1', profile=mySavedConfig)
 >>> e.send_async()
 >>>
 >>> e.subject = 'Message 2'
