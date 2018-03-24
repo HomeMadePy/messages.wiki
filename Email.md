@@ -23,6 +23,7 @@ After instantiating an Email object, using the API above, the following two meth
 * **send()**: sends the message **synchronously**.
 * **send_async()**: sends the message **asynchronously**.
 
+### Reuse
 The Email object can be used multiple times to send discrete emails, just modify any of the attributes and resend, for example:
 ```
 >>> from messages import Email
@@ -30,8 +31,8 @@ The Email object can be used multiple times to send discrete emails, just modify
               subject='Message 1', profile=mySavedConfig)
 >>> e.send_async()
 >>>
->>> e.subject = 'Message 2'
+>>> e.subject = 'Message 2'             # reusing the same Email instance
 >>> e.to = 'someoneElse@there.com'
 >>> e.send_async()
 ```
-```
+
