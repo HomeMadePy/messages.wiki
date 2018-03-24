@@ -22,3 +22,15 @@ Email(**from_**=None, **to**=None, **server**=None, **port**=None,
 After instantiating an Email object, using the API above, the following two methods can be used to send the message:
 * **send()**: sends the message **synchronously**.
 * **send_async()**: sends the message **asynchronously**.
+
+The Email object can be used multiple times to send discrete emails, just modify any of the attributes and resend, for example:
+```
+>>> from messages import Email
+>>> e = Email(from_='me@here.com', to='you@there.com', subject='Message 1', profile=mySavedConfig)
+>>> e.send_async()
+>>>
+>>> e.subject = 'Message 2'
+>>> e.to = 'someoneElse@there.com'
+>>> e.send_async()
+```
+```
