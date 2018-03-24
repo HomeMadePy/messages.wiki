@@ -36,3 +36,5 @@ The Email object can be used multiple times to send discrete emails, just modify
 >>> e.send_async()
 ```
 
+## Email Service Compatibility
+Some email services won't let python send emails right out of the box unless you first modify some settings.  For examples, **gmail** requires one to allow [less secure apps](https://myaccount.google.com/lesssecureapps) to function.
