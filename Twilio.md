@@ -32,4 +32,4 @@ After instantiating a Twilio object, using the API above, the following two meth
 ```
 
 ## Twilio Service
-In order to use this service, you must register with [twilio](https://www.twilio.com/) and create a **from_** number and get the required API credentials.  This is a paid service.
+In order to use this service, you must register with [twilio](https://www.twilio.com/), purchase a **from_** number, and get the required API credentials.  This is a paid service.
