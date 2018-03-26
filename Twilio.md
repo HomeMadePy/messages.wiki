@@ -31,5 +31,5 @@ After instantiating a Twilio object, using the API above, the following two meth
 >>> t.send_async()
 ```
 
-## Email Service Compatibility
-Some email services won't let python send emails right out of the box unless you first modify some settings.  For examples, **gmail** requires one to allow [less secure apps](https://myaccount.google.com/lesssecureapps) to function.
+## Twilio Service
+In order to use this service, you must register with [twilio](https://www.twilio.com/) and create a **from_** number and get the required API credentials.  This is a paid service.
