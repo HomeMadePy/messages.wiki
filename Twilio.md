@@ -1,1 +1,35 @@
-This is page is in progress...
+The **text** module provides an easy and intuitive interface to construct and send text messages.  Currently the only text message service offered is **twilio**
+
+## Twilio API
+Twilio(**from_**=None, **to**=None, **acct_sid**=None, **auth_token**=None,
+      **body**='', **attachments**=None, **profile**=None, **save**=False)
+
+* **from_**: (str) The phone number the message will originate from, i.e. '+16195553232'
+* **to**: (str) The destination phone number.
+* **body**: (str) The body text of the message to send.  Use body text from a **file** by setting body=file.read().
+* **acct_sid**: (str) the account sid, the **public** API credential you received from twilio.
+* **auth_token**: (str) the authentication token, the **private** API credential you received from twilio.  Stored securely in your system's keyring backend if save=True.
+* **attachments**: (str) a url, who's content you wish to attach in the message, such as a url for a picture.
+* **profile**: (str) profile name to configure or use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
+* **save**: (bool) save profile by name for later use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
+
+## Usage
+After instantiating a Twilio object, using the API above, the following two methods can be used to send the message:
+* **send()**: sends the message **synchronously**.
+* **send_async()**: sends the message **asynchronously**.
+
+## Example
+```
+>>> from messages import Twilio
+>>> t = Email(from_='+16195553232', to='+16198675309',
+              acct_sid='ACjfkldjl', auth_token='asdjfklsdfianfd', 
+              body='TestMessage', attachments='https://imgs.xkcd.com/comics/python.png', 
+              profile=mySavedConfig, save=True)
+>>> t.send_async()
+>>>
+>>> t.to = '+18885556767'             # reusing the same Twilio instance to send another message
+>>> t.send_async()
+```
+
+## Email Service Compatibility
+Some email services won't let python send emails right out of the box unless you first modify some settings.  For examples, **gmail** requires one to allow [less secure apps](https://myaccount.google.com/lesssecureapps) to function.
