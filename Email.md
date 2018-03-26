@@ -2,7 +2,7 @@ The **email** module provides an easy and intuitive interface to construct and s
 
 ## Email API
 Email(**from_**=None, **to**=None, **server**=None, **port**=None,
-      **password**=None, **cc**=None, **bcc**=None, **subject**='', **body**='', 
+      **password**=None, **cc**=None, **bcc**=None, **subject**="", **body**="", 
       **attachments**=None, **profile**=None, **save**=False)
 
 * **from_**: (str) The email address the message will originate from, i.e. 'me@here.com'
