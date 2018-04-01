@@ -67,11 +67,21 @@ Now that your parameters and credentials have been saved, future invocations are
 ```
 
 ### CLI Example
-The same concepts apply to the CLI, you just have to use the command-line arguments
+To create a config.json entry via the CLI, use the **-C** or **--configure** option.
 
 First time use:
 ```
-$ messages email -f 'me@here.com' -t 'you@there.com' -x 'p@ssw0rd' -P 'MyProfileName' -S
+$ messages email -C
+  You will need the following information to configure: email
+         ['from_', 'server', 'port', 'password']
+
+Continue [Y/N]? Y
+Enter Profile Name: MyProfileName
+Enter from_: me@here.com
+Enter server: smtp.here.com
+Enter port: 465
+password: *********
+$
 ```
 
 Later uses:
