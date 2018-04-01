@@ -12,6 +12,7 @@ Twilio(**from_**=None, **to**=None, **acct_sid**=None, **auth_token**=None,
 * **attachments**: (str) a url, who's content you wish to attach in the message, such as a url for a picture.
 * **profile**: (str) profile name to configure or use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
 * **save**: (bool) save profile by name for later use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
+    * params saved: **from_**, **acct_sid**, **auth_token** (via keyring).
 
 ## Usage
 After instantiating a Twilio object, using the API above, the following two methods can be used to send the message:
