@@ -17,6 +17,7 @@ Email(**from_**=None, **to**=None, **server**=None, **port**=None,
 * **attachments**: (str or list).  Single or list of absolute filepaths, relative filepaths if script is run in same directory as filepath, i.e. '/user/home/me/file1.txt', or ['./file1.txt', 'file2.txt']
 * **profile**: (str) profile name to configure or use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
 * **save**: (bool) save profile by name for later use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
+    * params saved: **from_**, **server**, **port**, **password** (via keyring).
 
 ## Usage
 After instantiating an Email object, using the API above, the following two methods can be used to send the message:
