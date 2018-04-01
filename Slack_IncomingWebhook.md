@@ -1,1 +1,32 @@
-This is page is in progress...
+The **slack** module provides an easy and intuitive interface to construct and send slack messages.  Currently the only slack message service offered is [**Incoming Webhooks** API](https://api.slack.com/incoming-webhooks), via the **SlackWebhook** class.
+
+## SlackWebhook API
+SlackWebhook(**from_**=None, **url**=None, **body**='', **attachments**=None, 
+             **params**=None, **profile**=None, **save**=False)
+
+* **from_**: (str) The phone number the message will originate from, i.e. '+16195553232'
+* **url**: (str) webhook url for installed slack app.  See [API](https://api.slack.com/incoming-webhooks) documentation.
+* **body**: (str) The body text of the message to send.  Use body text from a **file** by setting body=file.read().
+* **attachments**: (str or list) a url, or list of urls who's content you wish to attach in the message, such as a url for a picture.
+* **params**: (dict) additional attributes to add to each attachment, i.e. author_name, title, text, etc., see [API](https://api.slack.com/incoming-webhooks) for information on which attributes are possible.
+* **profile**: (str) profile name to configure or use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
+* **save**: (bool) save profile by name for later use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
+    * params saved: **from_**, **url**
+
+## Usage
+After instantiating a SlackWebhook object, using the API above, the following two methods can be used to send the message:
+* **send()**: sends the message **synchronously**.
+* **send_async()**: sends the message **asynchronously**.
+
+## Example
+```
+>>> from messages import SlackWebhook
+>>> s = SlackWebhook(from_='The Boss!', url='https://hooks.slack.com/services/Q7HWV7/EXAMPLE/JKLJDF89', 
+              body='TestMessage', attachments='https://imgs.xkcd.com/comics/python.png', 
+              profile=mySavedConfig, save=True)
+>>> s.send_async()
+>>>
+```
+
+## SlackWebhook Service
+In order to use this service, you must be a member of a Slack Team and have the ability to install an app in the team.  See the Slack [API](https://api.slack.com/incoming-webhooks).
