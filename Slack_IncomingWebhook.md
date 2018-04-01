@@ -4,7 +4,7 @@ The **slack** module provides an easy and intuitive interface to construct and s
 SlackWebhook(**from_**=None, **url**=None, **body**='', **attachments**=None, 
              **params**=None, **profile**=None, **save**=False)
 
-* **from_**: (str) The phone number the message will originate from, i.e. '+16195553232'
+* **from_**: (str) The name/username/nickname the message will originate from, i.e. 'The Boss'
 * **url**: (str) webhook url for installed slack app.  See [API](https://api.slack.com/incoming-webhooks) documentation.
 * **body**: (str) The body text of the message to send.  Use body text from a **file** by setting body=file.read().
 * **attachments**: (str or list) a url, or list of urls who's content you wish to attach in the message, such as a url for a picture.
