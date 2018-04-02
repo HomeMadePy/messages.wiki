@@ -25,10 +25,5 @@ Options:
 ```
 
 ## Recommended Use
-To get the most out of the CLI, it is best to configure a specific profile via the **-C** option.  See [configuration](https://github.com/trp07/messages/wiki/Configuration) for more detail.
+To get the most out of the CLI, it is best to configure a specific profile via the **-C** option.  See the [CLI Example](https://github.com/trp07/messages/wiki/Configuration#cli-example) to learn how to configure via the command line.
 
-### Configure
-```
-$ messages -C email
-
-```
