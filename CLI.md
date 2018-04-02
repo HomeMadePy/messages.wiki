@@ -1,4 +1,4 @@
-**Messages** is capable of being used in both scripts, programs, as well as via the command line.
+**Messages** is capable of being used in scripts, programs, as well as via the command line.
 
 ## Options
 ```
@@ -25,14 +25,14 @@ Options:
 ```
 
 ## Recommended Use
-To get the most out of the CLI, it is best to configure a specific profile via the **-C** option.  See the [CLI Example](https://github.com/trp07/messages/wiki/Configuration#cli-example) to learn how to configure via the command line.
+To get the most out of the CLI, it is best to configure a specific profile via the **-C** (**--configure**) option.  See the [CLI Example](https://github.com/trp07/messages/wiki/Configuration#cli-example) to learn how to configure via the command line.
 
 ## After Configuration
 One only needs to provide a minimal set of arguments to send a message via the command line once a profile is configured.
 
 ### Email
 ```
-$ messages email -t you@here.com -s "Test" -b "See the attached file" -f ~/docs/file.pdf -P myProfileName
+$ messages email -t you@here.com -s "Test" -b "See the attached file" -a ~/docs/file.pdf -P myProfileName
 ```
 
 ### Text
@@ -41,4 +41,4 @@ $ messages twilio -t +19998675309 -b "BTC price is below $7000, buy now!" -P myP
 ```
 
 ### Other message types
-The same concepts apply to all message types.  In order to see which messages are currently supported, use the **-T** option.
+The same concepts apply to all message types.  In order to see which messages are currently supported, use the **-T** (**--types**) option.
