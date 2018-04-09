@@ -42,6 +42,6 @@ If you intend to use this package to automate personal or work-related tasks, it
 ## Email Service Compatibility
 Some email services won't let python send emails right out of the box unless you first modify some settings.  
 
-###Gmail
+### Gmail
 * Requires one to allow [less secure apps](https://myaccount.google.com/lesssecureapps) to function.
 * You may also have to occasionally click an [unblock captcha](https://support.google.com/accounts/answer/6009563) to allow access through python.
