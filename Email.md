@@ -40,4 +40,8 @@ After instantiating an Email object, using the API above, the following two meth
 If you intend to use this package to automate personal or work-related tasks, it might be best to create a separate email account you can dedicate just to your program/script automation.  At this moment, this package does not support security features like two-factor authentication (TFA).  As such, if that is a feature you normally have enabled on your personal email, then it's best to create a separate email account with TFA disabled.
 
 ## Email Service Compatibility
-Some email services won't let python send emails right out of the box unless you first modify some settings.  For examples, **gmail** requires one to allow [less secure apps](https://myaccount.google.com/lesssecureapps) to function.
+Some email services won't let python send emails right out of the box unless you first modify some settings.  
+
+###Gmail
+* Requires one to allow [less secure apps](https://myaccount.google.com/lesssecureapps) to function.
+* You may also have to occasionally click an [unblock captcha](https://support.google.com/accounts/answer/6009563) to allow access through python.
