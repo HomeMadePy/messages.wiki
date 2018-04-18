@@ -1,6 +1,6 @@
 * [About](https://github.com/trp07/messages/wiki)
 * [Contributing](https://github.com/trp07/messages/wiki/Contributing)
-* [Todo List](https://github.com/trp07/messages/wiki/Todo)
+* [TODO List](https://github.com/trp07/messages/wiki/Todo)
 * Design
   * [Architecture/Design](https://github.com/trp07/messages/wiki/Architecture-and-Design)
 * [Installation](https://github.com/trp07/messages/wiki/Installation)
