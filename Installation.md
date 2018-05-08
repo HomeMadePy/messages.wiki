@@ -1,4 +1,4 @@
-Messages is **Python3 ONLY!**
+Messages is **Python 3.5+ ONLY!**
 
 Simply install by:
 ```
