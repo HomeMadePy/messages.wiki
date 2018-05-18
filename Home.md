@@ -6,3 +6,5 @@ Welcome to the **messages** wiki!
 * All contributors will be welcomed regardless of experience level!
 
 Join the conversation in the [**Messages** Slack Team](https://messages-py.herokuapp.com/).
+
+[![](https://messages-py.herokuapp.com/badge.svg)](https://messages-py.herokuapp.com)
