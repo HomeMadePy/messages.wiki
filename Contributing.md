@@ -1,7 +1,9 @@
 ## Thank you for your interest.  **All contributions are welcome!**
 
 ## Contributing Code and Docs
-- Please join the [Messages Slack Team](https://messages-py.herokuapp.com/) to discuss adding to the project so duplicate work is not created by other contributors.
+[![](https://messages-py.herokuapp.com/badge.svg)](https://messages-py.herokuapp.com)
+
+Please join the [Messages Slack Team](https://messages-py.herokuapp.com/) to discuss adding to the project so duplicate work is not created by other contributors.
 
 ### Style Guidelines
 
