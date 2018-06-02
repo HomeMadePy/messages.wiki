@@ -9,6 +9,6 @@
   * [API](https://github.com/trp07/messages/wiki/API)
   * Message Types:
     * [Email](https://github.com/trp07/messages/wiki/Email)
-    * [Telegram Bot](https://github.com/trp07/messages/wiki/Telegram)
+    * [Telegram Bot](https://github.com/trp07/messages/wiki/TelegramBot)
     * [Twilio](https://github.com/trp07/messages/wiki/Twilio)
     * [Slack Incoming Webhook](https://github.com/trp07/messages/wiki/Slack_IncomingWebhook)
