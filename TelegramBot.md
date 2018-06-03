@@ -20,6 +20,7 @@ TelegramBot(**from_**=None, **bot_token**=None, **chat_id**=None, **to**=None, *
 * **save**: (bool) save pertinent values in the messages config file,
             such as from_, chat_id, bot_token (encrypted keyring) to make
             sending messages faster.  See [Configuration](https://github.com/trp07/messages/wiki/Configuration)
+    * params saved: **bot_token**, **chat_id**
 
 ## Usage
 After instantiating a TelegramBot object, using the API above, the following two methods can be used to send the message:
