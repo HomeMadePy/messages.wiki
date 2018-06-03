@@ -73,7 +73,7 @@ Now that your parameters and credentials have been saved, future invocations are
 To create a config.json entry via the CLI, use the **-C** or **--configure** option.
 
 First time use:
-```linux
+```shell
 $ messages email -C
   You will need the following information to configure: email
          ['from_', 'server', 'port', 'password']
