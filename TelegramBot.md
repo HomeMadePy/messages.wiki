@@ -16,10 +16,10 @@ TelegramBot(**from_**=None, **bot_token**=None, **chat_id**=None, **to**=None, *
 * **params**: (dict) additional attributes to add to message,
             i.e. parse_mode (HTML or Markdown, see API for information
             on which attributes are possible.
-* **profile**: (str) use a separate account profile specified by name.  See [Configuration](https://github.com/trp07/messages/wiki/Configuration)
+* **profile**: (str) use a separate account profile specified by name, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
 * **save**: (bool) save pertinent values in the messages config file,
             such as from_, chat_id, bot_token (encrypted keyring) to make
-            sending messages faster.  See [Configuration](https://github.com/trp07/messages/wiki/Configuration)
+            sending messages faster, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
     * params saved: **bot_token**, **chat_id**
 
 ## Usage
