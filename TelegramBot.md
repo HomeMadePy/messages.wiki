@@ -16,10 +16,10 @@ TelegramBot(**from_**=None, **bot_token**=None, **chat_id**=None, **to**=None, *
 * **params**: (dict) additional attributes to add to message,
             i.e. parse_mode (HTML or Markdown, see API for information
             on which attributes are possible.
-* **profile**: (str) use a separate account profile specified by name
+* **profile**: (str) use a separate account profile specified by name.  See [Configuration](https://github.com/trp07/messages/wiki/Configuration)
 * **save**: (bool) save pertinent values in the messages config file,
             such as from_, chat_id, bot_token (encrypted keyring) to make
-            sending messages faster.
+            sending messages faster.  See [Configuration](https://github.com/trp07/messages/wiki/Configuration)
 
 ## Usage
 After instantiating a TelegramBot object, using the API above, the following two methods can be used to send the message:
