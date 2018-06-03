@@ -38,7 +38,7 @@ After instantiating an Email object, using the API above, the following two meth
               subject='Message 1', 
               body='This is an email message!',
               attachments=['./file1.txt', '~/home/usr/file2.pdf'],
-              profile=mySavedConfig,
+              profile=myProfileName,
               save=True)
 >>> e.send()          # send synchronously
 >>> e.send_async()    # send asynchronously
@@ -54,7 +54,7 @@ Message sent...
               subject='Message 1', 
               body='This is an email message!',
               attachments=['./file1.txt', '~/home/usr/file2.pdf'],
-              profile=mySavedConfig)
+              profile=myProfileName)
 >>> e.send()          # send synchronously
 >>> e.send_async()    # send asynchronously
 Message sent...
