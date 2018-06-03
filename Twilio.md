@@ -20,17 +20,40 @@ After instantiating a Twilio object, using the API above, the following two meth
 * **send_async()**: sends the message **asynchronously**.
 
 ## Example
-```
+
+### Example _**before**_ Configuring/Saving a profile, see [Configure](https://github.com/trp07/messages/wiki/Configuration)
+
+### Script/REPL
+```python
 >>> from messages import Twilio
->>> t = Email(from_='+16195553232', to='+16198675309',
-              acct_sid='ACjfkldjl', auth_token='asdjfklsdfianfd', 
-              body='TestMessage', attachments='https://imgs.xkcd.com/comics/python.png', 
-              profile=mySavedConfig, save=True)
->>> t.send_async()
->>>
->>> t.to = '+18885556767'             # reusing the same Twilio instance to send another message
->>> t.send_async()
+>>> t = Email(from_='+16195553232',
+              to='+16198675309',
+              acct_sid='ACjfkldjl',
+              auth_token='asdjfklsdfianfd', 
+              body='TestMessage', 
+              attachments='https://imgs.xkcd.com/comics/python.png', 
+              profile=mySavedConfig,
+              save=True)
+>>> t.send()          # send synchronously
+>>> t.send_async()    # send asynchronously
+Message sent...
 ```
+
+### Example _**after**_ Configuring/Saving a profile, see [Configure](https://github.com/trp07/messages/wiki/Configuration)
+
+### Script/REPL
+```python
+>>> from messages import Twilio
+>>> t = Email(from_='+16195553232',
+              to='+16198675309',
+              body='TestMessage', 
+              attachments='https://imgs.xkcd.com/comics/python.png', 
+              profile=mySavedConfig)
+>>> t.send()          # send synchronously
+>>> t.send_async()    # send asynchronously
+Message sent...
+```
+
 
 ## Twilio Service
 In order to use this service, you must register with [twilio](https://www.twilio.com/), purchase a **from_** number, and get the required API credentials.  This is a paid service.
