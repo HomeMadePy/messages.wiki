@@ -50,17 +50,20 @@ The configuration feature can be invoked either through a python script/REPL ses
 
 ### Script/REPL Example
 Note the use of the **profile** and **save** keyword argument.
-```
+```python
 >>> from messages import Email
->>> e = Email(from_='me@here.com', to='you@there.com', password='p@ssw0rd',
-              profile='MyProfileName', save=True)
+>>> e = Email(from_='me@here.com',
+              to='you@there.com', 
+              password='p@ssw0rd',
+              profile='MyProfileName', 
+              save=True)
 >>> # at this point the config file is created and saved 
 >>> # in the filepath specified above
 >>> e.send()
 ```
 
 Now that your parameters and credentials have been saved, future invocations are easier!
-```
+```python
 >>> from messages import Email
 >>> e = Email(to='you@there.com', profile='MyProfileName')
 >>> e.send()
@@ -70,7 +73,7 @@ Now that your parameters and credentials have been saved, future invocations are
 To create a config.json entry via the CLI, use the **-C** or **--configure** option.
 
 First time use:
-```
+```linux
 $ messages email -C
   You will need the following information to configure: email
          ['from_', 'server', 'port', 'password']
@@ -85,6 +88,6 @@ $
 ```
 
 Later uses:
-```
+```shell
 $ messages email -t 'you@there.com' -P 'MyProfileName'
 ```
