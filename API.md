@@ -14,7 +14,12 @@ Given a message type and a dictionary of kwargs, a message can be easily sent, l
 
 from messages import send
 
-kwargs = {'to': 'you@there.com', 'subject': 'Email Test!', 'body': 'This is an email message!', 'profile': 'myProfileName'}
+kwargs = {
+    'to': 'you@there.com', 
+    'subject': 'Email Test!', 
+    'body': 'This is an email message!', 
+    'profile': 'myProfileName',
+}
 
 send('email', **kwargs)
 ```
@@ -26,7 +31,11 @@ Thought is being put into making this module more robust and capable of using mu
 
 from messages import send
 
-kwargs = {'to': ['you@there.com', '+19998675309'], 'body': 'buy more bitcoin!', 'profile': 'myProfileName'}
+kwargs = {
+    'to': ['you@there.com', '+19998675309'],
+    'body': 'buy more bitcoin!',
+    'profile': 'myProfileName'
+}
 
 send(['email', 'twilio'], send_async=True, **kwargs)
 ``` 
