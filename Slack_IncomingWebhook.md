@@ -11,7 +11,7 @@ SlackWebhook(**from_**=None, **url**=None, **body**='', **attachments**=None,
 * **params**: (dict) additional attributes to add to each attachment, i.e. author_name, title, text, etc., see [API](https://api.slack.com/incoming-webhooks) for information on which attributes are possible.
 * **profile**: (str) profile name to configure or use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
 * **save**: (bool) save profile by name for later use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
-    * params saved: **from_**, **url**
+    * params saved: **from_**, **url** (via keyring)
 
 ## Usage
 After instantiating a SlackWebhook object, using the API above, the following two methods can be used to send the message:
