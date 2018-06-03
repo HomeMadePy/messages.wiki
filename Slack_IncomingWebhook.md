@@ -19,13 +19,17 @@ After instantiating a SlackWebhook object, using the API above, the following tw
 * **send_async()**: sends the message **asynchronously**.
 
 ## Example
-```
+```python
 >>> from messages import SlackWebhook
->>> s = SlackWebhook(from_='The Boss!', url='https://hooks.slack.com/services/Q7HWV7/EXAMPLE/JKLJDF89', 
-              body='TestMessage', attachments='https://imgs.xkcd.com/comics/python.png', 
-              profile=mySavedConfig, save=True)
->>> s.send_async()
->>>
+>>> s = SlackWebhook(from_='The Boss!',
+                url='https://hooks.slack.com/services/Q7HWV7/EXAMPLE/JKLJDF89', 
+                body='TestMessage', 
+                attachments='https://imgs.xkcd.com/comics/python.png', 
+                profile=myProfileName,
+                save=True)
+>>> s.send()          # send synchronously
+>>> s.send_async()    # send asynchronously
+Message sent...
 ```
 
 ## SlackWebhook Service
