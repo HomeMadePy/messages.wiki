@@ -32,7 +32,7 @@ After instantiating a Twilio object, using the API above, the following two meth
               auth_token='asdjfklsdfianfd', 
               body='TestMessage', 
               attachments='https://imgs.xkcd.com/comics/python.png', 
-              profile=mySavedConfig,
+              profile=myProfileName,
               save=True)
 >>> t.send()          # send synchronously
 >>> t.send_async()    # send asynchronously
@@ -48,9 +48,18 @@ Message sent...
               to='+16198675309',
               body='TestMessage', 
               attachments='https://imgs.xkcd.com/comics/python.png', 
-              profile=mySavedConfig)
+              profile=myProfileName)
 >>> t.send()          # send synchronously
 >>> t.send_async()    # send asynchronously
+Message sent...
+```
+
+### CLI
+```linux
+$ messages twilio -t '+16198675309' \
+-m 'Hello,\n\tTry this new package called MESSAGES!' \
+-a https://imgs.xkcd.com/comics/python.png
+-P myProfileName
 Message sent...
 ```
 
