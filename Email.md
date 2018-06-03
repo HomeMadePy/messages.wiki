@@ -25,16 +25,47 @@ After instantiating an Email object, using the API above, the following two meth
 * **send_async()**: sends the message **asynchronously**.
 
 ## Example
-```
+
+### Example _**before**_ Configuring/Saving a profile, see [Configure](https://github.com/trp07/messages/wiki/Configuration)
+### Script/REPL
+```python
 >>> from messages import Email
->>> e = Email(from_='me@here.com', to='you@there.com', 
-              subject='Message 1', profile=mySavedConfig)
->>> e.send_async()
->>>
->>> e.subject = 'Message 2'             # reusing the same Email instance
->>> e.to = 'someoneElse@there.com'      # to send other messages
->>> e.send_async()
+>>> e = Email(from_='me@here.com',
+              to='you@there.com',
+              server='smtp.there.com',
+              port=465,
+              password='P@ssw0rd'
+              subject='Message 1', 
+              profile=mySavedConfig,
+              save=True)
+>>> e.send()          # send synchronously
+>>> e.send_async()    # send asynchronously
+Message sent...
 ```
+
+### Example _**after**_ Configuring/Saving a profile, see [Configure](https://github.com/trp07/messages/wiki/Configuration)
+### REPL
+```python
+>>> from messages import Email
+>>> e = Email(from_='me@here.com',
+              to='you@there.com',
+              subject='Message 1', 
+              profile=mySavedConfig)
+>>> e.send()          # send synchronously
+>>> e.send_async()    # send asynchronously
+Message sent...
+```
+
+### CLI
+```linux
+$ messages email -t you@there.com \
+-m 'Hello,\n\tTry this new package called MESSAGES!' \
+-a ./file.txt
+-a ~/Documents/file2.pdf
+-P myProfileName
+Message sent...
+```
+
 
 ## Recommended Use
 If you intend to use this package to automate personal or work-related tasks, it might be best to create a separate email account you can dedicate just to your program/script automation.  At this moment, this package does not support security features like two-factor authentication (TFA).  As such, if that is a feature you normally have enabled on your personal email, then it's best to create a separate email account with TFA disabled.
