@@ -68,7 +68,7 @@ Message sent...
 ```
 
 ### CLI
-```linux
+```shell
 $ messages telegrambot -t @someone \
 -m 'Hello,\n\tTry this new package called MESSAGES!' \
 -a 'https://url1.com'
