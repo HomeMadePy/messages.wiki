@@ -19,6 +19,9 @@ After instantiating a SlackWebhook object, using the API above, the following tw
 * **send_async()**: sends the message **asynchronously**.
 
 ## Example
+### Example _**before**_ Configuring/Saving a profile, see [Configure](https://github.com/trp07/messages/wiki/Configuration)
+
+### Script/REPL
 ```python
 >>> from messages import SlackWebhook
 >>> s = SlackWebhook(from_='The Boss!',
@@ -29,6 +32,30 @@ After instantiating a SlackWebhook object, using the API above, the following tw
                 save=True)
 >>> s.send()          # send synchronously
 >>> s.send_async()    # send asynchronously
+Message sent...
+```
+
+### Example _**after**_ Configuring/Saving a profile, see [Configure](https://github.com/trp07/messages/wiki/Configuration)
+
+### Script/REPL
+```python
+>>> from messages import SlackWebhook
+>>> s = SlackWebhook(from_='The Boss!',
+                body='TestMessage', 
+                attachments='https://imgs.xkcd.com/comics/python.png', 
+                profile=myProfileName)
+>>> s.send()          # send synchronously
+>>> s.send_async()    # send asynchronously
+Message sent...
+```
+
+### CLI
+```linux
+$ messages slackwebhook \
+-m 'Hello,\n\tTry this new package called MESSAGES!' \
+-a 'https://url1.com'
+-a 'https://url2.com'
+-P myProfileName
 Message sent...
 ```
 
