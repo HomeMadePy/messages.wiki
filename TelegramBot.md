@@ -29,7 +29,7 @@ After instantiating a TelegramBot object, using the API above, the following two
 ## Example
 ### Example _**before**_ Configuring/Saving a profile, see [Configure](https://github.com/trp07/messages/wiki/Configuration)
 
-### REPL
+### Script/REPL
 ```python
 >>> from messages import TelegramBot
 >>> msg = 'Hello,\n\tTry this new package called MESSAGES!'
@@ -49,7 +49,7 @@ Message sent...
 
 ### Example _**after**_ Configuring/Saving a profile, see [Configure](https://github.com/trp07/messages/wiki/Configuration)
 
-### REPL
+### Script/REPL
 
 ```python
 >>> from messages import TelegramBot
