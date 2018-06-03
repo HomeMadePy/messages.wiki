@@ -55,7 +55,7 @@ Message sent...
 ```
 
 ### CLI
-```linux
+```shell
 $ messages twilio -t '+16198675309' \
 -m 'Hello,\n\tTry this new package called MESSAGES!' \
 -a https://imgs.xkcd.com/comics/python.png
