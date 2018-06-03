@@ -1,7 +1,7 @@
 **Messages** is capable of being used in scripts, programs, as well as via the command line.
 
 ## Options
-```
+```shell
 $ messages --help
 Usage: messages [OPTIONS] [TYPE]
 
@@ -31,12 +31,12 @@ To get the most out of the CLI, it is best to configure a specific profile via t
 One only needs to provide a minimal set of arguments to send a message via the command line once a profile is configured.
 
 ### Email
-```
+```shell
 $ messages email -t you@here.com -s "Test" -b "See the attached file" -a ~/docs/file.pdf -P myProfileName
 ```
 
 ### Text
-```
+```shell
 $ messages twilio -t +19998675309 -b "BTC price is below $7000, buy now!" -P myProfileName
 ```
 
