@@ -1,1 +1,82 @@
-# Work in progress...
+The **telegram** module provides an easy and intuitive interface to construct and send messages via the Telegram Bot API.
+
+## TelegramBot API
+TelegramBot(**from_**=None, **bot_token**=None, **chat_id**=None, **to**=None, **subject**=None,
+            **body**="", **attachments**=None, **params**=None, **profile**=None, **save**=False)
+
+* **from_**: (str) optional arg to specify who message is from.
+* **bot_token**: (str) auth token for bot.
+* **chat_id**: (str) chat_id for already-intiated chat.  Integer represented
+   as a string.  Recipient must have already initiated chat at some point in the past 
+   for bot to send message.
+* **to**: (str) if chat_id is unknown, can specify username of recipient to lookup via API call.
+* **subject**: (str) optional arg to specify message subject.
+* **body**: (str) message to send.
+* **attachments**: (str or list) each item is a url to attach
+* **params**: (dict) additional attributes to add to message,
+            i.e. parse_mode (HTML or Markdown, see API for information
+            on which attributes are possible.
+* **profile**: (str) use a separate account profile specified by name
+* **save**: (bool) save pertinent values in the messages config file,
+            such as from_, chat_id, bot_token (encrypted keyring) to make
+            sending messages faster.
+
+## Usage
+After instantiating a TelegramBot object, using the API above, the following two methods can be used to send the message:
+* **send()**: sends the message **synchronously**.
+* **send_async()**: sends the message **asynchronously**.
+
+## Example
+### Example _**before**_ Configuring/Saving a profile, see [Configure](https://github.com/trp07/messages/wiki/Configuration)
+
+### REPL
+```python
+>>> from messages import TelegramBot
+>>> msg = 'Hello,\n\tTry this new package called MESSAGES!'
+>>> t = TelegramBot(
+            bot_token='1234:ABCDEF',
+            to='@someone',    # or specify chat_id param
+            body=msg,
+            attachments=['https://url1.com', 'https://url2.com'],
+            profile='myProfileName',
+            save=True
+        )
+>>>
+>>> t.send()        # send synchronously
+>>> t.send_async()  # send asynchronously
+Message sent...
+```
+
+### Example _**after**_ Configuring/Saving a profile, see [Configure](https://github.com/trp07/messages/wiki/Configuration)
+
+### REPL
+
+```python
+>>> from messages import TelegramBot
+>>> msg = 'Hello,\n\tTry this new package called MESSAGES!'
+>>> t = TelegramBot(
+            to='@someone',
+            body=msg,
+            attachments=['https://url1.com', 'https://url2.com'],
+            profile='myProfileName'
+        )
+>>>
+>>> t.send()        # send synchronously
+>>> t.send_async()  # send asynchronously
+Message sent...
+```
+
+### CLI
+```linux
+$ messages telegrambot -t @someone \
+-m 'Hello,\n\tTry this new package called MESSAGES!' \
+-a 'https://url1.com'
+-a 'https://url2.com'
+-P myProfileName
+Message sent...
+```
+
+## Telegram API
+* See the [Telegram API](https://core.telegram.org/bots) documentation for more information
+* You must create a Telegram Bot first in order to use this feature
+* In order to send messages, **a chat must have already been initiated** between the bot and the intended recipient (otherwise bots would be spamming everyone on Telegram).  Therefore, use the App first to initiate a chat, then the python package will work with that specific user.
