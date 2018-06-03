@@ -9,7 +9,7 @@ send(**msg_type**, **send_async**=False, ***args**, ****kwargs**)
 
 ## Usage
 Given a message type and a dictionary of kwargs, a message can be easily sent, like so:
-```
+```python
 # program or script *.py file
 
 from messages import send
@@ -21,7 +21,7 @@ send('email', **kwargs)
 
 ## Future Work
 Thought is being put into making this module more robust and capable of using multiple message types with a single call to the API.  For example, ideally one would be able to send multiple messages, like so:
-```
+```python
 # program or script file *.py
 
 from messages import send
