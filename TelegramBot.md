@@ -4,20 +4,20 @@ The **telegram** module provides an easy and intuitive interface to construct an
 TelegramBot(**from_**=None, **bot_token**=None, **chat_id**=None, **to**=None, **subject**=None,
             **body**="", **attachments**=None, **params**=None, **profile**=None, **save**=False)
 
-* **from_**: (str) optional arg to specify who message is from.
-* **bot_token**: (str) auth token for bot.
+* **from_**: (str) [optional] arg to specify who message is from.
+* **bot_token**: (str) auth token for bot.  **Required** if not pulling bot_token from config file.  **Not required** if using saved bot_token in config file.
 * **chat_id**: (str) chat_id for already-intiated chat.  Integer represented
    as a string.  Recipient must have already initiated chat at some point in the past 
    for bot to send message.
-* **to**: (str) if chat_id is unknown, can specify username of recipient to lookup via API call.
-* **subject**: (str) optional arg to specify message subject.
-* **body**: (str) message to send.
-* **attachments**: (str or list) each item is a url to attach
-* **params**: (dict) additional attributes to add to message,
+* **to**: (str) [optional] if chat_id is unknown, can specify username of recipient to lookup via API call.
+* **subject**: (str) [optional] arg to specify message subject.
+* **body**: (str) [optional] message to send.
+* **attachments**: [optional] (str or list) each item is a url to attach
+* **params**: (dict) [optional] additional attributes to add to message,
             i.e. parse_mode (HTML or Markdown, see API for information
             on which attributes are possible.
-* **profile**: (str) use a separate account profile specified by name, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
-* **save**: (bool) save pertinent values in the messages config file,
+* **profile**: [optional] (str) use a separate account profile specified by name, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
+* **save**: (bool) [optional] save pertinent values in the messages config file,
             such as from_, chat_id, bot_token (encrypted keyring) to make
             sending messages faster, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
     * params saved: **bot_token**, **chat_id**
