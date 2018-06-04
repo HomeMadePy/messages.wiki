@@ -4,13 +4,13 @@ The **slack** module provides an easy and intuitive interface to construct and s
 SlackWebhook(**from_**=None, **url**=None, **body**='', **attachments**=None, 
              **params**=None, **profile**=None, **save**=False)
 
-* **from_**: (str) The name/username/nickname the message will originate from, i.e. 'The Boss'
-* **url**: (str) webhook url for installed slack app.  See [API](https://api.slack.com/incoming-webhooks) documentation.
-* **body**: (str) The body text of the message to send.  Use body text from a **file** by setting body=file.read().
-* **attachments**: (str or list) a url, or list of urls who's content you wish to attach in the message, such as a url for a picture.
-* **params**: (dict) additional attributes to add to each attachment, i.e. author_name, title, text, etc., see [API](https://api.slack.com/incoming-webhooks) for information on which attributes are possible.
-* **profile**: (str) profile name to configure or use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
-* **save**: (bool) save profile by name for later use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
+* **from_**: (str) [optional] The name/username/nickname the message will originate from, i.e. 'The Boss'
+* **url**: (str) webhook url for installed slack app.  See [API](https://api.slack.com/incoming-webhooks) documentation.  **Required** if not pulling url from config file.  **Not required** if using saved urln in config file.
+* **body**: (str) [optional] The body text of the message to send.  Use body text from a **file** by setting body=file.read().
+* **attachments**: (str or list) [optional] a url, or list of urls who's content you wish to attach in the message, such as a url for a picture.
+* **params**: (dict) [optional] additional attributes to add to each attachment, i.e. author_name, title, text, etc., see [API](https://api.slack.com/incoming-webhooks) for information on which attributes are possible.
+* **profile**: (str) [optional] profile name to configure or use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
+* **save**: (bool) [optional] save profile by name for later use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
     * params saved: **from_**, **url**
 
 ## Usage
