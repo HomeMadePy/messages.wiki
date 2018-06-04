@@ -1,7 +1,7 @@
 ## Config File Creation
 In order to make creating messages easier, **messages** uses the [jsonconfig](https://github.com/json-transformations/jsonconfig) package to store default profile settings and credentials.  A **config.json** file is created in the following OS-specific filepath:
 
-```shell
+```
 Mac OS X:
 ~/Library/Application Support/messages
 
