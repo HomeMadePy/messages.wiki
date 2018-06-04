@@ -4,14 +4,14 @@ The **text** module provides an easy and intuitive interface to construct and se
 Twilio(**from_**=None, **to**=None, **acct_sid**=None, **auth_token**=None,
       **body**='', **attachments**=None, **profile**=None, **save**=False)
 
-* **from_**: (str) The phone number the message will originate from, i.e. '+16195553232'
-* **to**: (str) The destination phone number.
-* **body**: (str) The body text of the message to send.  Use body text from a **file** by setting body=file.read().
-* **acct_sid**: (str) the account sid, the **public** API credential you received from twilio.
-* **auth_token**: (str) the authentication token, the **private** API credential you received from twilio.  Stored securely in your system's keyring backend if save=True.
-* **attachments**: (str) a url, who's content you wish to attach in the message, such as a url for a picture.
-* **profile**: (str) profile name to configure or use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
-* **save**: (bool) save profile by name for later use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
+* **from_**: (str) The phone number the message will originate from, i.e. '+16195553232'.  **Required** if not pulling phone number from config file.  **Not required** if using saved phone number in config file.
+* **to**: (str) [required] The destination phone number.
+* **body**: (str) [optional] The body text of the message to send.  Use body text from a **file** by setting body=file.read().
+* **acct_sid**: (str) the account sid, the **public** API credential you received from twilio.  **Required** if not pulling acct_sid from config file.  **Not required** if using saved acct_sid in config file.
+* **auth_token**: (str) the authentication token, the **private** API credential you received from twilio.  Stored securely in your system's keyring backend if save=True.  **Required** if not pulling auth_token from config file.  **Not required** if using saved auth_token in config file.
+* **attachments**: (str) [optional] a url, who's content you wish to attach in the message, such as a url for a picture.
+* **profile**: (str) [optional] profile name to configure or use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
+* **save**: (bool) [optional] save profile by name for later use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
     * params saved: **from_**, **acct_sid**, **auth_token** (via keyring).
 
 ## Usage
