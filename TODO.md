@@ -7,8 +7,12 @@ These are just some items that I would like the package to be able to do; howeve
 
 ### CLI:
 1.  Verify CLI options and validate behavior... _Does the CLI make sense_?
-2.  Investigate the possibility of using **lazy importing** to speed up CLI usage.
-3.  Make sending messages asynchronously execute a background process.  The way it currently is, the process still hangs even when calling ***.send_async()**.
+2.  Make sending messages asynchronously execute a background process.  The way it currently is, the process still hangs even when calling ***.send_async()**.
+
+### API:
+1.  Is the api specified in the **api.py** module intuitive
+2.  Allow for specifying multiple message types in one messages.send() call
+3.  Is there a better way to import a particular message class without having to import all of them at once?
 
 ### Ideas for Message Additions:
 *  WhatsApp
