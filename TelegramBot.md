@@ -9,7 +9,7 @@ TelegramBot(**from_**=None, **bot_token**=None, **chat_id**=None, **to**=None, *
 * **chat_id**: (str) chat_id for already-intiated chat.  Integer represented
    as a string.  Recipient must have already initiated chat at some point in the past 
    for bot to send message.
-* **to**: (str) [optional] if chat_id is unknown, can specify username of recipient to lookup via API call.
+* **to**: (str) [optional] if chat_id is unknown, can specify username of recipient to lookup via API call.  This may return None if chat is older than 24-hours old.
 * **subject**: (str) [optional] arg to specify message subject.
 * **body**: (str) [optional] message to send.
 * **attachments**: [optional] (str or list) each item is a url to attach
@@ -36,7 +36,7 @@ After instantiating a TelegramBot object, using the API above, the following two
 >>> msg = 'Hello,\n\tTry this new package called MESSAGES!'
 >>> t = TelegramBot(
             bot_token='1234:ABCDEF',
-            to='@someone',    # or specify chat_id param
+            chat_id='12345678',
             body=msg,
             attachments=['https://url1.com', 'https://url2.com'],
             profile='myProfileName',
@@ -56,7 +56,6 @@ Message sent...
 >>> from messages import TelegramBot
 >>> msg = 'Hello,\n\tTry this new package called MESSAGES!'
 >>> t = TelegramBot(
-            to='@someone',
             body=msg,
             attachments=['https://url1.com', 'https://url2.com'],
             profile='myProfileName'
@@ -69,7 +68,7 @@ Message sent...
 
 ### CLI
 ```shell
-$ messages telegrambot -t @someone \
+$ messages telegrambot \
 -m 'Hello,\n\tTry this new package called MESSAGES!' \
 -a 'https://url1.com'
 -a 'https://url2.com'
