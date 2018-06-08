@@ -80,6 +80,13 @@ Message sent...
 * See the [Telegram API](https://core.telegram.org/bots) documentation for more information
 * You must create a Telegram Bot first in order to use this feature
 * In order to send messages, **a chat must have already been initiated** between the bot and the intended recipient (otherwise bots would be spamming everyone on Telegram).  Therefore, use the App first to initiate a chat, then the python package will work with that specific user.
+* To find the **chat_id** param, initiate a chat via a standard telegram client with the bot account, then you can use the **get_chat_id** method:
+```python
+>>> from messages import TelegramBot
+>>> t = TelegramBot()
+>>> t.get_chat_id('@yourUserName')
+1234567
+```
 
 ## TODO
 * At the moment only urls can be uploaded as files, specifically only .jpg, .gif, and .pdf files.  Need to enable file uploads from local host to send to the Telegram client.  **Help wanted.**
