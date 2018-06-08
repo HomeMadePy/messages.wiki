@@ -83,7 +83,8 @@ Message sent...
 * To find the **chat_id** param, initiate a chat via a standard telegram client with the bot account, then you can use the **get_chat_id** method:
 ```python
 >>> from messages import TelegramBot
->>> t = TelegramBot()
+>>> t = TelegramBot(bot_token='ABCD:1234')      # if not already configured
+>>> t = TelegramBot(profile='yourProfileName')  # if already configured
 >>> t.get_chat_id('@yourUserName')
 1234567
 ```
