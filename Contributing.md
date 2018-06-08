@@ -9,13 +9,14 @@ Please join the [Messages Slack Team](https://messages-py.herokuapp.com/) to dis
 
 - Fork the repository and create a branch to add your contributions.
 - [PEP8 Style Python Code](https://www.python.org/dev/peps/pep-0008/).
-- reStructuredText (reST) for Documentation.
+- Markdown for Documentation.
 
 ### Testing Guidelines
 
 - Use pytest.
-- Use flake8.
+- Use pytest-mock
 - Use tox.
 - All added features must be tested.
 - Ensure all tests pass before committing code.
 - Bug fixes must include added tests.
+- **Feel free to ask for help**!
