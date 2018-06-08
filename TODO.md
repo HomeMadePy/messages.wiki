@@ -13,8 +13,7 @@ These are just some items that I would like the package to be able to do; howeve
 ### Ideas for Message Additions:
 *  WhatsApp
 *  [Textbelt](https://textbelt.com/)
-*  [Slack Real Time Messaging](https://api.slack.com/rtm)
-*  [Slack Web API](https://api.slack.com/web)
+*  [Slack postMessage](https://api.slack.com/methods/chat.postMessage)
 *  [Facebook Messenger](https://developers.facebook.com/docs/messenger-platform)
 *  AWS relevant messages
 *  IRC
