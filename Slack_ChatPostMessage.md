@@ -1,7 +1,7 @@
 The **slack** module provides an easy and intuitive interface to construct and send slack messages via the [chat.PostMessage API](https://api.slack.com/methods/chat.postMessage).
 
 ## SlackPost API
-SlackPost(**from_**=None, **token**=None, channel=None, **body**='', **attachments**=None, 
+SlackPost(**from_**=None, **token**=None, **channel**=None, **body**='', **attachments**=None, 
              **params**=None, **profile**=None, **save**=False)
 
 * **from_**: (str) [optional] The name/username/nickname the message will originate from, i.e. 'The Boss'
