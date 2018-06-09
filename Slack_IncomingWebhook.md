@@ -1,4 +1,4 @@
-The **slack** module provides an easy and intuitive interface to construct and send slack messages.  Currently the only slack message service offered is [**Incoming Webhooks** API](https://api.slack.com/incoming-webhooks), via the **SlackWebhook** class.
+The **slack** module provides an easy and intuitive interface to construct and send slack messages via the [**Incoming Webhooks** API](https://api.slack.com/incoming-webhooks).
 
 ## SlackWebhook API
 SlackWebhook(**from_**=None, **url**=None, **body**='', **attachments**=None, 
