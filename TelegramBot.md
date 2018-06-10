@@ -38,7 +38,7 @@ After instantiating a TelegramBot object, using the API above, the following two
             bot_token='1234:ABCDEF',
             chat_id='12345678',
             body=msg,
-            attachments=['https://url1.com', 'https://url2.com'],
+            attachments=['https://url1.com/picture.gif', 'https://url2.com/file.pdf'],
             profile='myProfileName',
             save=True
         )
@@ -57,7 +57,7 @@ Message sent...
 >>> msg = 'Hello,\n\tTry this new package called MESSAGES!'
 >>> t = TelegramBot(
             body=msg,
-            attachments=['https://url1.com', 'https://url2.com'],
+            attachments=['https://url1.com/picture.gif', 'https://url2.com/file.pdf'],
             profile='myProfileName'
         )
 >>>
@@ -70,8 +70,8 @@ Message sent...
 ```shell
 $ messages telegrambot \
 -m 'Hello,\n\tTry this new package called MESSAGES!' \
--a 'https://url1.com'
--a 'https://url2.com'
+-a 'https://url1.com/picture.gif'
+-a 'https://url2.com/file.pdf'
 -P myProfileName
 Message sent...
 ```
