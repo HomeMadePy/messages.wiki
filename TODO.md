@@ -4,6 +4,7 @@ These are just some items that I would like the package to be able to do; howeve
 1.  Create a nice logo that captures the intent of the package: messages via python.
 2.  Continue to update docs and examples.
 3.  Improve any area in this package that can be improved, made more efficient, made more compatible, etc.
+4.  Create a better ```__repr__``` method in the ```messages._interface.Message``` interface class that mimics the output the **attrs** package creates.
 
 ### CLI:
 1.  Verify CLI options and validate behavior... _Does the CLI make sense_?
