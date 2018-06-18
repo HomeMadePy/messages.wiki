@@ -70,8 +70,8 @@ Message sent...
 ```shell
 $ messages telegrambot \
 -m 'Hello,\n\tTry this new package called MESSAGES!' \
--a 'https://url1.com/picture.gif'
--a 'https://url2.com/file.pdf'
+-a 'https://url1.com/picture.gif' \
+-a 'https://url2.com/file.pdf' \
 -P myProfileName
 Message sent...
 ```
