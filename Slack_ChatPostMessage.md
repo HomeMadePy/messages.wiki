@@ -55,8 +55,8 @@ Message sent...
 ```shell
 $ messages slackpost \
 -m 'Hello,\n\tBuy more Bitcoin!' \
--a 'https://url1.com'
--a 'https://url2.com'
+-a 'https://url1.com/picture.gif' \
+-a 'https://url2.com/file.pdf' \
 -P myProfileName
 Message sent...
 ```
