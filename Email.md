@@ -64,8 +64,8 @@ Message sent...
 ```shell
 $ messages email -t you@there.com \
 -m 'Hello,\n\tTry this new package called MESSAGES!' \
--a ./file.txt
--a ~/Documents/file2.pdf
+-a ./file.txt \
+-a ~/Documents/file2.pdf \
 -P myProfileName
 Message sent...
 ```
