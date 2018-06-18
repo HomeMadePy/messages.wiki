@@ -53,8 +53,8 @@ Message sent...
 ```shell
 $ messages slackwebhook \
 -m 'Hello,\n\tTry this new package called MESSAGES!' \
--a 'https://url1.com'
--a 'https://url2.com'
+-a 'https://url1.com' \
+-a 'https://url2.com' \
 -P myProfileName
 Message sent...
 ```
