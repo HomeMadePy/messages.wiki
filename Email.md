@@ -34,7 +34,7 @@ After instantiating an Email object, using the API above, the following two meth
               to='you@there.com',
               server='smtp.there.com',
               port=465,
-              password='P@ssw0rd'
+              password='P@ssw0rd',
               subject='Message 1', 
               body='This is an email message!',
               attachments=['./file1.txt', '~/home/usr/file2.pdf'],
