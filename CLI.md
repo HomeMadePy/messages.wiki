@@ -7,8 +7,12 @@ Usage: messages [OPTIONS] [TYPE]
 
   Specify Message-Type, Recipients, and Content to send.
 
+  [TYPE] = email, twilio, ...
+
+      try `messages --types` to see all available types
+
 Options:
-  -f, --from_ TEXT       From address/phone/etc.
+  -f, --from TEXT        From address/phone/etc.
   -t, --to TEXT          Primary (To) recipient.
   -c, --carboncopy TEXT  Carbon Copy (CC) addresses.
   -b, --blindcopy TEXT   Blind Carbon Copy (BCC) addresses.
@@ -20,6 +24,7 @@ Options:
   -P, --profile TEXT     Specify pre-configured user profile.
   -T, --types            List available message types and exit.
   -C, --configure        Configure specified message type and exit.
+  -V, --verbose          Display verbose output and debug information.
   --version              Show the version and exit.
   --help                 Show this message and exit.
 ```
@@ -32,12 +37,22 @@ One only needs to provide a minimal set of arguments to send a message via the c
 
 ### Email
 ```shell
-$ messages email -t you@here.com -s "Test" -b "See the attached file" -a ~/docs/file.pdf -P myProfileName
+$ messages email \
+-t you@here.com \
+-s "Test" \
+-b "See the attached file" \
+-a ~/docs/file.pdf \
+-P myProfileName \
+-V
 ```
 
 ### Text
 ```shell
-$ messages twilio -t +19998675309 -b "BTC price is below $7000, buy now!" -P myProfileName
+$ messages twilio \
+-t +19998675309 \
+-b "BTC price is below $7000, buy now!" \
+-P myProfileName \
+-V
 ```
 
 ### Other message types
