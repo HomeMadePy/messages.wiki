@@ -44,6 +44,7 @@ $ messages email \
 > -a ~/docs/file.pdf \
 > -P myProfileName \
 > -V
+
 Debugging info
 --------------
 2018-Aug-03 19:31:30 Message created.
@@ -64,10 +65,21 @@ Message sent.
 ### Text
 ```shell
 $ messages twilio \
--t +19998675309 \
--m "BTC price is below $7000, buy now!" \
--P myProfileName \
--V
+> -t +19998675309 \
+> -m "BTC price is below $7000, buy now!" \
+> -P myProfileName \
+> -V
+
+Debugging info
+--------------
+2018-Aug-03 19:34:52 Message created.
+2018-Aug-03 19:34:54 Twilio info: 
+ * From: +15556667777
+ * To: ['+13334446666']
+ * Body: BTC price is below $7000, buy now!...
+ * Attachments: None
+ * SID: SM5105201dd97cd532ef679
+Message sent.
 ```
 
 ### Other message types
