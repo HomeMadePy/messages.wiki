@@ -40,7 +40,7 @@ One only needs to provide a minimal set of arguments to send a message via the c
 $ messages email \
 -t you@here.com \
 -s "Test" \
--b "See the attached file" \
+-m "See the attached file" \
 -a ~/docs/file.pdf \
 -P myProfileName \
 -V
@@ -50,7 +50,7 @@ $ messages email \
 ```shell
 $ messages twilio \
 -t +19998675309 \
--b "BTC price is below $7000, buy now!" \
+-m "BTC price is below $7000, buy now!" \
 -P myProfileName \
 -V
 ```
