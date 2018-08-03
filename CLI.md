@@ -38,12 +38,27 @@ One only needs to provide a minimal set of arguments to send a message via the c
 ### Email
 ```shell
 $ messages email \
--t you@here.com \
--s "Test" \
--m "See the attached file" \
--a ~/docs/file.pdf \
--P myProfileName \
--V
+> -t you@here.com \
+> -s "Test" \
+> -m "See the attached file" \
+> -a ~/docs/file.pdf \
+> -P myProfileName \
+> -V
+Debugging info
+--------------
+2018-Aug-03 19:31:30 Message created.
+2018-Aug-03 19:31:32 Login successful.
+2018-Aug-03 19:31:34 Logged out.
+2018-Aug-03 19:31:34 Email info: 
+ * Server: smtp.gmail.com:465
+ * From: yourEmail@gmail.com
+ * To: ['someoneElse@gmail.com']
+ * Cc: None
+ * Bcc: None
+ * Subject: Test
+ * Body: See the attached file...
+ * Attachments: ['~/docs/file.pdf']
+Message sent.
 ```
 
 ### Text
