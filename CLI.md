@@ -51,7 +51,7 @@ Debugging info
 2018-Aug-03 19:31:32 Login successful.
 2018-Aug-03 19:31:34 Logged out.
 2018-Aug-03 19:31:34 Email info: 
- * Server: smtp.gmail.com:465
+ * Server: smtp.here.com:465
  * From: yourEmail@here.com
  * To: ['you@there.com']
  * Cc: None
