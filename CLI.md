@@ -38,7 +38,7 @@ One only needs to provide a minimal set of arguments to send a message via the c
 ### Email
 ```shell
 $ messages email \
-> -t you@here.com \
+> -t you@there.com \
 > -s "Test" \
 > -m "See the attached file" \
 > -a ~/docs/file.pdf \
@@ -52,8 +52,8 @@ Debugging info
 2018-Aug-03 19:31:34 Logged out.
 2018-Aug-03 19:31:34 Email info: 
  * Server: smtp.gmail.com:465
- * From: yourEmail@gmail.com
- * To: ['someoneElse@gmail.com']
+ * From: yourEmail@here.com
+ * To: ['you@there.com']
  * Cc: None
  * Bcc: None
  * Subject: Test
@@ -75,7 +75,7 @@ Debugging info
 2018-Aug-03 19:34:52 Message created.
 2018-Aug-03 19:34:54 Twilio info: 
  * From: +15556667777
- * To: ['+13334446666']
+ * To: ['+19998675309']
  * Body: BTC price is below $7000, buy now!...
  * Attachments: None
  * SID: SM5105201dd97cd532ef679
