@@ -12,5 +12,5 @@
     * [Telegram Bot](https://github.com/trp07/messages/wiki/TelegramBot)
     * [Twilio](https://github.com/trp07/messages/wiki/Twilio)
     * [Slack](https://github.com/trp07/messages/wiki/Slack)
-      * [Incoming Webhook](https://github.com/trp07/messages/wiki/Slack_IncomingWebhook)
-      * [chat.postMessage](https://github.com/trp07/messages/wiki/Slack_ChatPostMessage)
+      * [Webhook](https://github.com/trp07/messages/wiki/Slack_IncomingWebhook)
+      * [postMessage](https://github.com/trp07/messages/wiki/Slack_ChatPostMessage)
