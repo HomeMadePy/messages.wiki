@@ -1,8 +1,12 @@
 Messages is **Python 3.5+ ONLY!**
 
 Simply install by:
-```
+```shell
 $ pip install messages
+```
+**Or**
+```shell
+$ pip3 install messages
 ```
 
 # Notes
