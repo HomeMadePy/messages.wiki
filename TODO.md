@@ -5,11 +5,9 @@ These are just some items that I would like the package to be able to do; howeve
 2.  Continue to update docs and examples.
 3.  Improve any area in this package that can be improved, made more efficient, made more compatible, etc.
 4.  Create a better ```__repr__``` method in the ```messages._interface.Message``` interface class that mimics the output the **attrs** package creates.
-5.  Incorporate logging
 
 ### CLI:
 1.  Verify CLI options and validate behavior... _Does the CLI make sense_?
-2.  Make sending messages asynchronously execute a background process.  The way it currently is, the process still hangs even when calling ***.send_async()**.
 
 ### API:
 1.  Is the api specified in the **api.py** module intuitive
@@ -19,7 +17,6 @@ These are just some items that I would like the package to be able to do; howeve
 ### Ideas for Message Additions:
 *  WhatsApp
 *  [Textbelt](https://textbelt.com/)
-*  [Slack postMessage](https://api.slack.com/methods/chat.postMessage)
 *  [Facebook Messenger](https://developers.facebook.com/docs/messenger-platform)
 *  AWS relevant messages
 *  IRC
