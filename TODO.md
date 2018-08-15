@@ -17,7 +17,7 @@ These are just some items that I would like the package to be able to do; howeve
 
 ### Testing:
 1.  **Integration Testing** - create an end-to-end integration suite that doesn't mock out the actual API calls, that way API changes can be found early and updated in the package.  Maybe this can be done in a couple of phases:  
-    * Some VCR service to record HTTP interactions, so end-to-end testing can be done, including offline testing.  Such as through **VCRpy** or **Betamax**.
+    * Some VCR service to record HTTP interactions, so end-to-end testing can be done, including offline testing.  Such as through [VCRpy](https://github.com/kevin1024/vcrpy) or [Betamax](https://github.com/betamaxpy/betamax).
     * Actually calling the API in each test, possibly by stored secret credentials using a service like **AWS SSM**
 
 ### Ideas for Message Additions:
