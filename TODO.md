@@ -21,7 +21,7 @@ These are just some items that I would like the package to be able to do; howeve
     * Actually calling the API in each test, possibly by stored secret credentials using a service like **AWS SSM**
 
 ### Eventloop Implementation:
-1.  The Eventloop in the `_eventloop.py` module currently uses the **asyncio** module to send asynchronously.  Investigate if it might be better to just use a subprocess with a shared **multiprocessing.queues.Queue** datastructure.
+1.  The Eventloop in the `_eventloop.py` module currently uses the **asyncio** module to send asynchronously.  Investigate if it might be better to just use a subprocess with a shared **multiprocessing.queues.Queue** data structure.
 
 
 ### Ideas for Message Additions:
