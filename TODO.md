@@ -20,6 +20,10 @@ These are just some items that I would like the package to be able to do; howeve
     * Some VCR service to record HTTP interactions, so end-to-end testing can be done, including offline testing.  Such as through [VCRpy](https://github.com/kevin1024/vcrpy) or [Betamax](https://github.com/betamaxpy/betamax).
     * Actually calling the API in each test, possibly by stored secret credentials using a service like **AWS SSM**
 
+### Eventloop Implementation:
+1.  The Eventloop in the `_eventloop.py` module currently uses the **asyncio** module to send asynchronously.  Investigate if it might be better to just use a subprocess with a shared **multiprocessing.queues.Queue** datastructure.
+
+
 ### Ideas for Message Additions:
 *  WhatsApp
 *  [Textbelt](https://textbelt.com/)
