@@ -1,11 +1,11 @@
 The **telegram** module provides an easy and intuitive interface to construct and send messages via the Telegram Bot API.
 
 ## TelegramBot API
-TelegramBot(**from_**=None, **bot_token**=None, **chat_id**=None, **to**=None, **subject**=None,
+TelegramBot(**from_**=None, **auth**=None, **chat_id**=None, **to**=None, **subject**=None,
             **body**="", **attachments**=None, **params**=None, **profile**=None, **save**=False)
 
 * **from_**: (str) [optional] arg to specify who message is from.
-* **bot_token**: (str) auth token for bot.  **Required** if not pulling bot_token from config file.  **Not required** if using saved bot_token in config file.
+* **auth**: (str) auth token for bot.  **Required** if not pulling auth from config file.  **Not required** if using saved auth in config file.
 * **chat_id**: (str) chat_id for already-intiated chat.  Integer represented
    as a string.  Recipient must have already initiated chat at some point in the past 
    for bot to send message.
@@ -35,7 +35,7 @@ After instantiating a TelegramBot object, using the API above, the following two
 >>> from messages import TelegramBot
 >>> msg = 'Hello,\n\tTry this new package called MESSAGES!'
 >>> t = TelegramBot(
-            bot_token='1234:ABCDEF',
+            auth='1234:ABCDEF',
             chat_id='12345678',
             body=msg,
             attachments=['https://url1.com/picture.gif', 'https://url2.com/file.pdf'],
@@ -83,7 +83,7 @@ Message sent...
 * To find the **chat_id** param, initiate a chat via a standard telegram client with the bot account, then you can use the **get_chat_id** method:
 ```python
 >>> from messages import TelegramBot
->>> t = TelegramBot(bot_token='ABCD:1234')      # if not already configured
+>>> t = TelegramBot(auth='ABCD:1234')      # if not already configured
 >>> t = TelegramBot(profile='yourProfileName')  # if already configured
 >>> t.get_chat_id('@yourUserName')
 1234567
