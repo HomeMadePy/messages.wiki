@@ -1,48 +1,37 @@
 **Messages** is capable of being used in scripts, programs, as well as via the command line.
 
-## Options
+## Commands
 ```shell
 $ messages --help
-Usage: messages [OPTIONS] [TYPE]
+Usage: messages [OPTIONS] COMMAND [ARGS]...
 
-  Specify Message-Type, Recipients, and Content to send.
-
-  [TYPE] = email, twilio, ...
-
-      try `messages --types` to see all available types
+  See available commands below to create appropriate message.
 
 Options:
-  -f, --from TEXT        From address/phone/etc.
-  -t, --to TEXT          Primary (To) recipient.
-  -c, --carboncopy TEXT  Carbon Copy (CC) addresses.
-  -b, --blindcopy TEXT   Blind Carbon Copy (BCC) addresses.
-  -s, --subject TEXT     Subject line.
-  -m, --body TEXT        Message body text.
-  -M, --file TEXT        Read message body from filepath.
-  -a, --attach TEXT      Attachments -- filepath or url to attach.
-  -S, --save             Save default values/credentials.
-  -P, --profile TEXT     Specify pre-configured user profile.
-  -T, --types            List available message types and exit.
-  -C, --configure        Configure specified message type and exit.
-  -V, --verbose          Display verbose output and debug information.
-  --version              Show the version and exit.
-  --help                 Show this message and exit.
+  --version  Show the version and exit.
+  --help     Show this message and exit.
+
+Commands:
+  configure     Configure profiles for the given message...
+  email         Send email message.
+  slackpost     Send SlackPost message.
+  slackwebhook  Send SlackWebhook message.
+  telegram      Send TelegramBot message.
+  twilio        Send twilio text message.
 ```
 
 ## Recommended Use
-To get the most out of the CLI, it is best to configure a specific profile via the **-C** (**--configure**) option.  See the [CLI Example](https://github.com/trp07/messages/wiki/Configuration#cli-example) to learn how to configure via the command line.
+To get the most out of the CLI, it is best to configure a specific profile via the **configure** command.  See the [CLI Example](https://github.com/trp07/messages/wiki/Configuration#cli-example) to learn how to configure via the command line.
 
 ## After Configuration
 One only needs to provide a minimal set of arguments to send a message via the command line once a profile is configured.
 
 ### Email
 ```shell
-$ messages email \
+$ messages email myProfileName "See the attached file" \
 > -t you@there.com \
 > -s "Test" \
-> -m "See the attached file" \
 > -a ~/docs/file.pdf \
-> -P myProfileName \
 > -V
 
 Debugging info
@@ -64,10 +53,8 @@ Message sent.
 
 ### Text
 ```shell
-$ messages twilio \
+$ messages twilio myProfileName "BTC price is below $7000, buy now!" \
 > -t +19998675309 \
-> -m "BTC price is below $7000, buy now!" \
-> -P myProfileName \
 > -V
 
 Debugging info
@@ -83,4 +70,28 @@ Message sent.
 ```
 
 ### Other message types
-The same concepts apply to all message types.  In order to see which messages are currently supported, use the **-T** (**--types**) option.
+The same concepts apply to all message types.  In order to see which options are available for each message type, see the following example:
+
+```shell
+$ messages email --help
+Usage: messages email [OPTIONS] [PROFILE] [BODY]
+
+  Send email message.
+
+  * PROFILE: Pre-configured user profile.
+
+  * BODY:    message body text.
+
+Options:
+  -f, --from TEXT        Originating (from) email address
+  -t, --to TEXT          Recipient email addresses.
+  -c, --carboncopy TEXT  Carbon Copy (CC) email addresses.
+  -b, --blindcopy TEXT   Blind Carbon Copy (BCC) email addresses.
+  -s, --subject TEXT     Subject line.
+  -m, --file TEXT        Read message body from filepath.
+  -a, --attach TEXT      Attachments -- filepath to attach.
+  -S, --save             Save default values in current profile.
+  -P, --profile TEXT     Specify pre-configured user profile.
+  -V, --verbose          Display verbose output and debug information.
+  --help                 Show this message and exit.
+```
