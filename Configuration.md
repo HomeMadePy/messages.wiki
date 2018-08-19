@@ -54,7 +54,7 @@ Note the use of the **profile** and **save** keyword argument.
 >>> from messages import Email
 >>> e = Email(from_='me@here.com',
               to='you@there.com', 
-              password='p@ssw0rd',
+              auth='p@ssw0rd',
               profile='MyProfileName', 
               save=True)
 >>> # at this point the config file is created and saved 
@@ -70,16 +70,16 @@ Now that your parameters and credentials have been saved, future invocations are
 ```
 
 ### CLI Example
-To create a config.json entry via the CLI, use the **-C** or **--configure** option.
+To create a config.json entry via the CLI, use the **configure** command.
 
 First time use:
 ```shell
-$ messages email -C
+$ messages configure email
   You will need the following information to configure: email
          ['from_', 'server', 'port', 'password']
 
 Continue [Y/N]? Y
-Enter Profile Name: MyProfileName
+Enter Profile Name: myProfileName
 Enter from_: me@here.com
 Enter server: smtp.here.com
 Enter port: 465
@@ -89,5 +89,5 @@ $
 
 Later uses:
 ```shell
-$ messages email -t 'you@there.com' -P 'MyProfileName'
+$ messages email myProfileName "Hello, this is a message" -t 'you@there.com'
 ```
