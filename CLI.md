@@ -1,6 +1,8 @@
 **Messages** is capable of being used in scripts, programs, as well as via the command line.
 
-## Commands
+## CLI
+Invoking the **help** option, you can see the list of available commands.
+
 ```shell
 $ messages --help
 Usage: messages [OPTIONS] COMMAND [ARGS]...
@@ -18,6 +20,33 @@ Commands:
   slackwebhook  Send SlackWebhook message.
   telegram      Send TelegramBot message.
   twilio        Send twilio text message.
+```
+
+## Commands
+In order to see which options are available for each message type, see the following example:
+
+```shell
+$ messages email --help
+Usage: messages email [OPTIONS] [PROFILE] [BODY]
+
+  Send email message.
+
+  * PROFILE: Pre-configured user profile.
+
+  * BODY:    message body text.
+
+Options:
+  -f, --from TEXT        Originating (from) email address
+  -t, --to TEXT          Recipient email addresses.
+  -c, --carboncopy TEXT  Carbon Copy (CC) email addresses.
+  -b, --blindcopy TEXT   Blind Carbon Copy (BCC) email addresses.
+  -s, --subject TEXT     Subject line.
+  -m, --file TEXT        Read message body from filepath.
+  -a, --attach TEXT      Attachments -- filepath to attach.
+  -S, --save             Save default values in current profile.
+  -P, --profile TEXT     Specify pre-configured user profile.
+  -V, --verbose          Display verbose output and debug information.
+  --help                 Show this message and exit.
 ```
 
 ## Recommended Use
@@ -67,31 +96,4 @@ Debugging info
  * Attachments: None
  * SID: SM5105201dd97cd532ef679
 Message sent.
-```
-
-### Other message types
-The same concepts apply to all message types.  In order to see which options are available for each message type, see the following example:
-
-```shell
-$ messages email --help
-Usage: messages email [OPTIONS] [PROFILE] [BODY]
-
-  Send email message.
-
-  * PROFILE: Pre-configured user profile.
-
-  * BODY:    message body text.
-
-Options:
-  -f, --from TEXT        Originating (from) email address
-  -t, --to TEXT          Recipient email addresses.
-  -c, --carboncopy TEXT  Carbon Copy (CC) email addresses.
-  -b, --blindcopy TEXT   Blind Carbon Copy (BCC) email addresses.
-  -s, --subject TEXT     Subject line.
-  -m, --file TEXT        Read message body from filepath.
-  -a, --attach TEXT      Attachments -- filepath to attach.
-  -S, --save             Save default values in current profile.
-  -P, --profile TEXT     Specify pre-configured user profile.
-  -V, --verbose          Display verbose output and debug information.
-  --help                 Show this message and exit.
 ```
