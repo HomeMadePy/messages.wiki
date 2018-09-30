@@ -75,15 +75,22 @@ To create a config.json entry via the CLI, use the **configure** command.
 First time use:
 ```shell
 $ messages configure email
-  You will need the following information to configure: email
-         ['from_', 'server', 'port', 'password']
+Configure a profile for: email
+You will need the following information:
+   * From email address (e.g. you@here.com)
+   * Email server url (e.g. smtp.here.com)
+   * Email server port number (e.g. 465)
+Authorization/credentials required:
+   * Email service password
 
 Continue [Y/N]? Y
-Enter Profile Name: myProfileName
-Enter from_: me@here.com
-Enter server: smtp.here.com
-Enter port: 465
+Profile Name: myProfileName
+From email address (e.g. you@here.com): me@here.com
+Email server url (e.g. smtp.here.com): smtp.here.com
+Email server port number (e.g. 465): 465
 password: *********
+[+] Configuration entry for <myProfileName> created.
+[+] Configuration file location: /home/yourprofile/.config/messages/config.json
 $
 ```
 
