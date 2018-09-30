@@ -5,7 +5,6 @@ These are just some items that I would like the package to be able to do; howeve
 2.  Continue to update docs and examples.
 3.  Improve any area in this package that can be improved, made more efficient, made more compatible, etc.
 4.  Change each message class to have a **credentials** parameter, which is a tuple of the credentials needed to access that service, instead of a specific param for each credential-type.  That'll make each message interface more consistent with each other.
-5.  Create a better ```__repr__``` method in the ```messages._interface.Message``` interface class that mimics the output the **attrs** package creates.  The **auth** param will be obfuscated, so credentials are not displayed on the screen.
 
 ### CLI:
 1.  Verify CLI options and validate behavior... _Does the CLI make sense_?
