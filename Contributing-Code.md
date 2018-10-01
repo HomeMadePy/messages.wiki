@@ -18,7 +18,6 @@ $ git clone https://github.com/trp07/messages.git
 $ cd messages/
 $ pip install -e .
 $ pip install -r requirements-dev.txt
-$ cd messages/tests
 $ pytest -v
 $ git branch "yourBranchName"
 $ git checkout "yourBranchName"
@@ -38,7 +37,7 @@ $ git checkout "yourBranchName"
 - All added features must be tested
 - Ensure all tests pass before committing code
 ```shell
-$ cd messages/tests
+$ cd messages/
 $ pytest -v
 ```
 - Bug fixes must include added tests
