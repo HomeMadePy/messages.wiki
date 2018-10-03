@@ -23,17 +23,11 @@ $ git branch "yourBranchName"
 $ git checkout "yourBranchName"
 ```
 
-### Style Guidelines
-
-- [PEP8 Style Python Code](https://www.python.org/dev/peps/pep-0008/).
-- Markdown for Documentation.
-
 
 ### Testing Guidelines
 
 - Use pytest for unit test
 - Use pytest-mock for mocking
-- Use tox.
 - All added features must be tested
 - Ensure all tests pass before committing code
 ```shell
