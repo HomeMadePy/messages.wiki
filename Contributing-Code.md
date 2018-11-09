@@ -60,7 +60,15 @@ from ._interface import Message
 
 class YourNewMsg(Message):
 
-    def __init__(self, from_=None, to=None, auth=None, verbose=False, profile=None...):
+    def __init__(
+        self,
+        from_=None,
+        to=None,
+        auth=None,
+        verbose=False, 
+        profile=None..., # and so forth for other params
+     ):
+
         self.from_ = from_
         self.to = to
         self.auth = auth
