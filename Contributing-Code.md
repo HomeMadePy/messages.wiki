@@ -23,6 +23,8 @@ $ git branch "yourBranchName"
 $ git checkout "yourBranchName"
 ```
 
+### Getting Started
+- Use [**black**](https://github.com/ambv/black) for code formatting
 
 ### Testing Guidelines
 
