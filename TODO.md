@@ -26,6 +26,7 @@ These are just some items that I would like the package to be able to do; howeve
 ### Ideas for Message Additions:
 *  WhatsApp
 *  [Textbelt](https://textbelt.com/)
+*  Texting via [SMS Gateways](https://www.opentextingonline.com/emailtotext.aspx)
 *  [Facebook Messenger](https://developers.facebook.com/docs/messenger-platform)
 *  AWS relevant messages
 *  IRC
