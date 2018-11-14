@@ -14,6 +14,11 @@ WhatsApp(**from_**=None, **to**=None, **auth**=None,
     * params saved: **from_**, **acct_sid**, **auth_token** (via keyring).
 * **verbose**: (bool) [optional] print verbose output.
 
+## Usage
+After instantiating a Twilio object, using the API above, the following two methods can be used to send the message:
+* **send()**: sends the message **synchronously**.
+* **send_async()**: sends the message **asynchronously**.
+
 
 ### Example _**before**_ Configuring/Saving a profile, see [Configure](https://github.com/trp07/messages/wiki/Configuration)
 
