@@ -2,7 +2,7 @@ The **slack** module provides an easy and intuitive interface to construct and s
 
 ## SlackWebhook API
 SlackWebhook(**from_**=None, **auth**=None, **body**='', **attachments**=None, 
-             **params**=None, **profile**=None, **save**=False)
+             **params**=None, **profile**=None, **save**=False, **verbose**=False)
 
 * **from_**: (str) [optional] The name/username/nickname the message will originate from, i.e. 'The Boss'
 * **auth**: (str) webhook url for installed slack app.  See [API](https://api.slack.com/incoming-webhooks) documentation.  **Required** if not pulling auth from config file.  **Not required** if using saved auth in config file.
@@ -12,6 +12,7 @@ SlackWebhook(**from_**=None, **auth**=None, **body**='', **attachments**=None,
 * **profile**: (str) [optional] profile name to configure or use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
 * **save**: (bool) [optional] save profile by name for later use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
     * params saved: **from_**, **url**
+* **verbose**: (bool) [optional] print verbose output.
 
 ## Usage
 After instantiating a SlackWebhook object, using the API above, the following two methods can be used to send the message:
