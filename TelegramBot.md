@@ -2,7 +2,7 @@ The **telegram** module provides an easy and intuitive interface to construct an
 
 ## TelegramBot API
 TelegramBot(**from_**=None, **auth**=None, **chat_id**=None, **to**=None, **subject**=None,
-            **body**="", **attachments**=None, **params**=None, **profile**=None, **save**=False)
+            **body**="", **attachments**=None, **params**=None, **profile**=None, **save**=False, **verbose**=False)
 
 * **from_**: (str) [optional] arg to specify who message is from.
 * **auth**: (str) auth token for bot.  **Required** if not pulling auth from config file.  **Not required** if using saved auth in config file.
@@ -21,6 +21,8 @@ TelegramBot(**from_**=None, **auth**=None, **chat_id**=None, **to**=None, **subj
             such as from_, chat_id, bot_token (encrypted keyring) to make
             sending messages faster, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
     * params saved: **bot_token**, **chat_id**
+* **verbose**: (bool) [optional] print verbose output.
+
 
 ## Usage
 After instantiating a TelegramBot object, using the API above, the following two methods can be used to send the message:
