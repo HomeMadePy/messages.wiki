@@ -14,3 +14,4 @@
     * [Slack](https://github.com/trp07/messages/wiki/Slack)
       * [Webhook](https://github.com/trp07/messages/wiki/Slack_IncomingWebhook)
       * [postMessage](https://github.com/trp07/messages/wiki/Slack_ChatPostMessage)
+    * [WhatsApp](https://github.com/trp07/messages/wiki/WhatsApp)
