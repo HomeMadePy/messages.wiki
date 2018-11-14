@@ -2,7 +2,7 @@ The **slack** module provides an easy and intuitive interface to construct and s
 
 ## SlackPost API
 SlackPost(**from_**=None, **auth**=None, **channel**=None, **body**='', **attachments**=None, 
-             **params**=None, **profile**=None, **save**=False)
+             **params**=None, **profile**=None, **save**=False, **verbose**=False)
 
 * **from_**: (str) [optional] The name/username/nickname the message will originate from, i.e. 'The Boss'
 * **auth**: (str) authorization token with the required scopes.  **Required** if not pulling auth from config file.  **Not required** if using saved auth in config file.
@@ -13,6 +13,7 @@ SlackPost(**from_**=None, **auth**=None, **channel**=None, **body**='', **attach
 * **profile**: (str) [optional] profile name to configure or use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
 * **save**: (bool) [optional] save profile by name for later use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
     * params saved: **token**, **channel**
+* **verbose**: (bool) [optional] print verbose output.
 
 ## Usage
 After instantiating a SlackPost object, using the API above, the following two methods can be used to send the message:
