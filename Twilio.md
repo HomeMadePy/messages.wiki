@@ -2,7 +2,7 @@ The **text** module provides an easy and intuitive interface to construct and se
 
 ## Twilio API
 Twilio(**from_**=None, **to**=None, **auth**=None,
-      **body**='', **attachments**=None, **profile**=None, **save**=False)
+      **body**='', **attachments**=None, **profile**=None, **save**=False, **verbose**=False)
 
 * **from_**: (str) The phone number the message will originate from, i.e. '+16195553232'.  **Required** if not pulling phone number from config file.  **Not required** if using saved phone number in config file.
 * **to**: (str) [required] The destination phone number.
@@ -12,6 +12,7 @@ Twilio(**from_**=None, **to**=None, **auth**=None,
 * **profile**: (str) [optional] profile name to configure or use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
 * **save**: (bool) [optional] save profile by name for later use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
     * params saved: **from_**, **acct_sid**, **auth_token** (via keyring).
+* **verbose**: (bool) [optional] print verbose output.
 
 ## Usage
 After instantiating a Twilio object, using the API above, the following two methods can be used to send the message:
@@ -25,7 +26,7 @@ After instantiating a Twilio object, using the API above, the following two meth
 ### Script/REPL
 ```python
 >>> from messages import Twilio
->>> t = Email(from_='+16195553232',
+>>> t = Twilio(from_='+16195553232',
               to='+16198675309',
               auth=('ACjfkldjl', 'asdjfklsdfianfd'), 
               body='TestMessage', 
@@ -42,7 +43,7 @@ Message sent...
 ### Script/REPL
 ```python
 >>> from messages import Twilio
->>> t = Email(from_='+16195553232',
+>>> t = Twilio(from_='+16195553232',
               to='+16198675309',
               body='TestMessage', 
               attachments='https://imgs.xkcd.com/comics/python.png', 
