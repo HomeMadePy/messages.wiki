@@ -15,7 +15,7 @@ WhatsApp(**from_**=None, **to**=None, **auth**=None,
 * **verbose**: (bool) [optional] print verbose output.
 
 ## Usage
-After instantiating a Twilio object, using the API above, the following two methods can be used to send the message:
+After instantiating a WhatsApp object, using the API above, the following two methods can be used to send the message:
 * **send()**: sends the message **synchronously**.
 * **send_async()**: sends the message **asynchronously**.
 
