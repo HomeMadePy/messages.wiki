@@ -3,7 +3,7 @@ The **email** module provides an easy and intuitive interface to construct and s
 ## Email API
 Email(**from_**=None, **to**=None, **server**=None, **port**=None,
       **auth**=None, **cc**=None, **bcc**=None, **subject**="", **body**="", 
-      **attachments**=None, **profile**=None, **save**=False)
+      **attachments**=None, **profile**=None, **save**=False, **verbose**=False)
 
 * **from_**: (str) The email address the message will originate from, i.e. 'me@here.com'.  **Required** if not pulling address from config file.  **Not required** if using saved address in config file.
 * **to**: (str or list) [required unless 'cc' or 'bcc' param set] A single or list of email addresses as the primary recipients, i.e. 'you@there.com' or ['him@there.com', 'her@there.com']
@@ -18,6 +18,8 @@ Email(**from_**=None, **to**=None, **server**=None, **port**=None,
 * **profile**: (str) [optional] profile name to configure or use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
 * **save**: (bool) [optional] save profile by name for later use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
     * params saved: **from_**, **server**, **port**, **password** (via keyring).
+* **verbose**: (bool) [optional] print verbose output.
+
 
 ## Usage
 After instantiating an Email object, using the API above, the following two methods can be used to send the message:
