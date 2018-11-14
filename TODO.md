@@ -23,8 +23,7 @@ These are just some items that I would like the package to be able to do; howeve
 1.  The Eventloop in the `_eventloop.py` module currently uses the **asyncio** module to send asynchronously.  Investigate if it might be better to just use a subprocess with a shared **multiprocessing.queues.Queue** data structure.
 
 
-### Ideas for Message Additions:
-*  WhatsApp
+### Ideas (non-exhaustive) for Message Additions:
 *  [Textbelt](https://textbelt.com/)
 *  Texting via [SMS Gateways](https://www.opentextingonline.com/emailtotext.aspx)
 *  [Facebook Messenger](https://developers.facebook.com/docs/messenger-platform)
