@@ -20,6 +20,7 @@ Commands:
   slackwebhook  Send SlackWebhook message.
   telegram      Send TelegramBot message.
   twilio        Send twilio text message.
+  whatsapp      Send WhatsApp text message via the Twilio...
 ```
 
 ## Commands
