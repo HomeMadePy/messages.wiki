@@ -1,10 +1,10 @@
 These are just some items that I would like the package to be able to do; however, please feel free to add features that are not on this list!
 
 ### General:
-1.  Create a nice logo that captures the intent of the package: messages via python.
-2.  Continue to update docs and examples.
+1.  Continue to update docs and examples.
+2.  Migrate docs from the wiki to a webpage like readthedocs.io
 3.  Improve any area in this package that can be improved, made more efficient, made more compatible, etc.
-4.  Change each message class to have a **credentials** parameter, which is a tuple of the credentials needed to access that service, instead of a specific param for each credential-type.  That'll make each message interface more consistent with each other.
+
 
 ### CLI:
 1.  Verify CLI options and validate behavior... _Does the CLI make sense_?
@@ -27,6 +27,7 @@ These are just some items that I would like the package to be able to do; howeve
 *  [Textbelt](https://textbelt.com/)
 *  Texting via [SMS Gateways](https://www.opentextingonline.com/emailtotext.aspx)
 *  [Facebook Messenger](https://developers.facebook.com/docs/messenger-platform)
+*  Twitter DM
 *  AWS relevant messages
 *  IRC
 *  Discord
