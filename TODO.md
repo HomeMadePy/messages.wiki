@@ -7,7 +7,7 @@ These are just some items that I would like the package to be able to do; howeve
 
 
 ### CLI:
-1.  Verify CLI options and validate behavior... _Does the CLI make sense_?
+1.  Verify CLI options and validate behavior... _Does the CLI make sense_?  _Is it intuitive_?
 
 ### API Module:
 1.  Is the api specified in the **api.py** module intuitive
