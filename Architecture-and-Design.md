@@ -10,3 +10,8 @@ This is a basic, non-standard UML diagram showing the basic relationships betwee
 ### CLI Use
 The sequence of events and life-cycle of objects when sending a message via the CLI.
 ![messages_sequence_cli](https://user-images.githubusercontent.com/18299151/48645378-92dd3f80-e9f6-11e8-82a1-7e83db9b5668.png)
+
+### Program/REPL Use
+The sequence of events and life-cycle of objects when sending a message via the REPL or in a program.  Note the frame at the bottom depicting an **asynchronous** invocation.
+
+![messages_sequence_program](https://user-images.githubusercontent.com/18299151/48646659-8c50c700-e9fa-11e8-91fd-1706f63b28f1.png)
