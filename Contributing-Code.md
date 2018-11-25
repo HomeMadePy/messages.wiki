@@ -78,7 +78,7 @@ class YourNewMsg(Message):
         if self.profile:
             check_config_file(self)
 
-       # anything else needed completing in your __init__ method
+       # anything else needed to complete your __init__ method
 
 
     def __str__(self):
