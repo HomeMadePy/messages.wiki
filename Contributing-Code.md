@@ -54,11 +54,17 @@ $ pytest -v
 ```python
 """Your new message class."""
 
-from._config import check_config_file
+from ._config import check_config_file
+from ._eventloop import MESSAGELOOP
+from ._exceptions import MessageSendError
 from ._interface import Message
+from ._utils import credential_property
+from ._utils import validate_property
+from ._utils import timestamp
 
 
 class YourNewMsg(Message):
+    auth = credential_property('auth')
 
     def __init__(
         self,
@@ -91,5 +97,8 @@ class YourNewMsg(Message):
 
     def send_async(self):
         # add a send_async method
+        """Send message asynchronously."""
+        MESSAGELOOP.add_message(self)
+
 
 ```
