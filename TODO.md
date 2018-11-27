@@ -4,6 +4,7 @@ These are just some items that I would like the package to be able to do; howeve
 1.  Continue to update docs and examples.
 2.  Migrate docs from the wiki to a webpage like readthedocs.io
 3.  Improve any area in this package that can be improved, made more efficient, made more compatible, etc.
+4.  When instantiating a message object and the user changes the profile name, have the instance re-check the config profile.  Perhaps this involves making the **profile** attribute a **property**.
 
 
 ### CLI:
