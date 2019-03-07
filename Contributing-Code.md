@@ -8,7 +8,8 @@ Please join the [Messages Slack Team](https://messages-py.herokuapp.com/) to dis
 ### Getting Started
 
 - Fork the repository
-- Install **messages** in **editable** (-e option) mode
+- Create a virtualenv and install [**poetry**](https://github.com/sdispater/poetry)
+- Install **messages** in **development** mode
 - Install test dependencies
 - Run unit tests and ensure all pass
     - Post a bug report if any fail
@@ -16,8 +17,8 @@ Please join the [Messages Slack Team](https://messages-py.herokuapp.com/) to dis
 ```shell
 $ git clone https://github.com/trp07/messages.git
 $ cd messages/
-$ pip install -e .
-$ pip install -r requirements-dev.txt
+$ pip install poetry
+$ poetry install
 $ pytest -v
 $ git branch "yourBranchName"
 $ git checkout "yourBranchName"
