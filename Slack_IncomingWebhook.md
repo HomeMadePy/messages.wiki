@@ -20,11 +20,12 @@ After instantiating a SlackWebhook object, using the API above, the following me
 ### Script/REPL
 ```python
 >>> from messages import SlackWebhook
->>> s = SlackWebhook(from_='The Boss!',
+>>> s = SlackWebhook(
+                from_='The Boss!',
                 auth='https://hooks.slack.com/services/Q7HWV7/EXAMPLE/JKLJDF89', 
                 body='TestMessage', 
                 attachments='https://imgs.xkcd.com/comics/python.png', 
-)
+         )
 >>> s.send()         
 Message sent...
 ```
