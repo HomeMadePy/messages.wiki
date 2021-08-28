@@ -2,7 +2,7 @@ The **slack** module provides an easy and intuitive interface to construct and s
 
 ## SlackWebhook API
 SlackWebhook(**from_**=None, **auth**=None, **body**='', **attachments**=None, 
-             **params**=None, **profile**=None, **save**=False, **verbose**=False)
+             **params**=None, **verbose**=False)
 
 * **from_**: (str) [optional] The name/username/nickname the message will originate from, i.e. 'The Boss'
 * **auth**: (str) webhook url for installed slack app.  See [API](https://api.slack.com/incoming-webhooks) documentation.  **Required** if not pulling auth from config file.  **Not required** if using saved auth in config file.
