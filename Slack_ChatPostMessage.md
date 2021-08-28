@@ -10,55 +10,25 @@ SlackPost(**from_**=None, **auth**=None, **channel**=None, **body**='', **attach
 * **body**: (str) [optional] The body text of the message to send.  Use body text from a **file** by setting body=file.read().
 * **attachments**: (str or list) [optional] a url, or list of urls who's content you wish to attach in the message, such as a url for a picture.
 * **params**: (dict) [optional] additional attributes to add to each attachment, i.e. author_name, title, text, etc., see [API](https://api.slack.com/incoming-webhooks) for information on which attributes are possible.
-* **profile**: (str) [optional] profile name to configure or use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
-* **save**: (bool) [optional] save profile by name for later use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
-    * params saved: **token**, **channel**
 * **verbose**: (bool) [optional] print verbose output.
 
 ## Usage
-After instantiating a SlackPost object, using the API above, the following two methods can be used to send the message:
-* **send()**: sends the message **synchronously**.
-* **send_async()**: sends the message **asynchronously**.
+After instantiating a SlackPost object, using the API above, the following method can be used to send the message:
+* **send()**: sends the message **synchronously**
 
 ## Example
-### Example _**before**_ Configuring/Saving a profile, see [Configure](https://github.com/trp07/messages/wiki/Configuration)
 
 ### Script/REPL
 ```python
 >>> from messages import SlackPost
->>> s = SlackPost(from_='Your Robot!',
+>>> s = SlackPost(
+                from_='Your Robot!',
                 auth='1234abcd',
                 channel='general', 
                 body='Buy more Bitcoin!', 
                 attachments='https://imgs.xkcd.com/comics/python.png', 
-                profile=myProfileName,
-                save=True)
->>> s.send()          # send synchronously
->>> s.send_async()    # send asynchronously
-Message sent...
-```
-
-### Example _**after**_ Configuring/Saving a profile, see [Configure](https://github.com/trp07/messages/wiki/Configuration)
-
-### Script/REPL
-```python
->>> from messages import SlackPost
->>> s = SlackPost(from_='Your Robot',
-                body='Buy more Bitcoin!', 
-                attachments='https://imgs.xkcd.com/comics/python.png', 
-                profile=myProfileName)
->>> s.send()          # send synchronously
->>> s.send_async()    # send asynchronously
-Message sent...
-```
-
-### CLI
-```shell
-$ messages slackpost \
--m 'Hello,\n\tBuy more Bitcoin!' \
--a 'https://url1.com/picture.gif' \
--a 'https://url2.com/file.pdf' \
--P myProfileName
+        )
+>>> s.send()         
 Message sent...
 ```
 
