@@ -19,12 +19,11 @@ Email(**from_**=None, **to**=None, **server**=None, **port**=None,
 
 
 ## Usage
-After instantiating an Email object, using the API above, the following two methods can be used to send the message:
+After instantiating an Email object, using the API above, the following method can be used to send the message:
 * **send()**: sends the message **synchronously**.
 
 ## Example
 
-### Example 
 ### Script/REPL
 ```python
 >>> from messages import Email
