@@ -9,19 +9,13 @@ Twilio(**from_**=None, **to**=None, **auth**=None,
 * **body**: (str) [optional] The body text of the message to send.  Use body text from a **file** by setting body=file.read().
 * **auth**: (list or tuple) twilio api credentials: (acct_sid, auth_token).  **Required** if not pulling auth from config file.  **Not required** if using saved auth in config file.
 * **attachments**: (str) [optional] a url, who's content you wish to attach in the message, such as a url for a picture.
-* **profile**: (str) [optional] profile name to configure or use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
-* **save**: (bool) [optional] save profile by name for later use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
-    * params saved: **from_**, **acct_sid**, **auth_token** (via keyring).
 * **verbose**: (bool) [optional] print verbose output.
 
 ## Usage
-After instantiating a Twilio object, using the API above, the following two methods can be used to send the message:
-* **send()**: sends the message **synchronously**.
-* **send_async()**: sends the message **asynchronously**.
+After instantiating a Twilio object, using the API above, the following method can be used to send the message:
+* **send()**: sends the message **synchronously**
 
 ## Example
-
-### Example _**before**_ Configuring/Saving a profile, see [Configure](https://github.com/trp07/messages/wiki/Configuration)
 
 ### Script/REPL
 ```python
@@ -31,37 +25,10 @@ After instantiating a Twilio object, using the API above, the following two meth
               auth=('ACjfkldjl', 'asdjfklsdfianfd'), 
               body='TestMessage', 
               attachments='https://imgs.xkcd.com/comics/python.png', 
-              profile=myProfileName,
-              save=True)
->>> t.send()          # send synchronously
->>> t.send_async()    # send asynchronously
+)
+>>> t.send()         
 Message sent...
 ```
-
-### Example _**after**_ Configuring/Saving a profile, see [Configure](https://github.com/trp07/messages/wiki/Configuration)
-
-### Script/REPL
-```python
->>> from messages import Twilio
->>> t = Twilio(from_='+16195553232',
-              to='+16198675309',
-              body='TestMessage', 
-              attachments='https://imgs.xkcd.com/comics/python.png', 
-              profile=myProfileName)
->>> t.send()          # send synchronously
->>> t.send_async()    # send asynchronously
-Message sent...
-```
-
-### CLI
-```shell
-$ messages twilio -t '+16198675309' \
--m 'Hello,\n\tTry this new package called MESSAGES!' \
--a 'https://imgs.xkcd.com/comics/python.png' \
--P myProfileName
-Message sent...
-```
-
 
 ## Twilio Service
 In order to use this service, you must register with [twilio](https://www.twilio.com/), purchase a **from_** number, and get the required API credentials.  This is a paid service.
