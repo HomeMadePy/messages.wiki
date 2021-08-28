@@ -3,7 +3,7 @@ The **email** module provides an easy and intuitive interface to construct and s
 ## Email API
 Email(**from_**=None, **to**=None, **server**=None, **port**=None,
       **auth**=None, **cc**=None, **bcc**=None, **subject**="", **body**="", 
-      **attachments**=None, **profile**=None, **save**=False, **verbose**=False)
+      **attachments**=None, **verbose**=False)
 
 * **from_**: (str) The email address the message will originate from, i.e. 'me@here.com'.  **Required** if not pulling address from config file.  **Not required** if using saved address in config file.
 * **to**: (str or list) [required unless 'cc' or 'bcc' param set] A single or list of email addresses as the primary recipients, i.e. 'you@there.com' or ['him@there.com', 'her@there.com']
@@ -15,20 +15,16 @@ Email(**from_**=None, **to**=None, **server**=None, **port**=None,
 * **subject**: (str) [optional] The email message subject line.
 * **body**: (str) [optional] The body text of the message to send.  Use body text from a **file** by setting body=file.read().
 * **attachments**: (str or list) [optional] Single or list of absolute filepaths, relative filepaths if script is run in same directory as filepath, i.e. '/user/home/me/file1.txt', or ['./file1.txt', 'file2.txt']
-* **profile**: (str) [optional] profile name to configure or use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
-* **save**: (bool) [optional] save profile by name for later use, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
-    * params saved: **from_**, **server**, **port**, **password** (via keyring).
 * **verbose**: (bool) [optional] print verbose output.
 
 
 ## Usage
 After instantiating an Email object, using the API above, the following two methods can be used to send the message:
 * **send()**: sends the message **synchronously**.
-* **send_async()**: sends the message **asynchronously**.
 
 ## Example
 
-### Example _**before**_ Configuring/Saving a profile, see [Configure](https://github.com/trp07/messages/wiki/Configuration)
+### Example 
 ### Script/REPL
 ```python
 >>> from messages import Email
@@ -39,36 +35,9 @@ After instantiating an Email object, using the API above, the following two meth
               auth='P@ssw0rd',
               subject='Message 1', 
               body='This is an email message!',
-              attachments=['./file1.txt', '~/home/usr/file2.pdf'],
-              profile=myProfileName,
-              save=True)
->>> e.send()          # send synchronously
->>> e.send_async()    # send asynchronously
-Message sent...
-```
-
-### Example _**after**_ Configuring/Saving a profile, see [Configure](https://github.com/trp07/messages/wiki/Configuration)
-### REPL
-```python
->>> from messages import Email
->>> e = Email(from_='me@here.com',
-              to='you@there.com',
-              subject='Message 1', 
-              body='This is an email message!',
-              attachments=['./file1.txt', '~/home/usr/file2.pdf'],
-              profile=myProfileName)
->>> e.send()          # send synchronously
->>> e.send_async()    # send asynchronously
-Message sent...
-```
-
-### CLI
-```shell
-$ messages email -t you@there.com \
--m 'Hello,\n\tTry this new package called MESSAGES!' \
--a ./file.txt \
--a ~/Documents/file2.pdf \
--P myProfileName
+              attachments=['./file1.txt', '~/home/usr/file2.pdf']
+)
+>>> e.send()          
 Message sent...
 ```
 
