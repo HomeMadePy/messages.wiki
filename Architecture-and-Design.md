@@ -1,4 +1,4 @@
-- This page is a work in progress...
+## **This page is deprecated and will be updated, please disregard all**
 - This page shows a high-level overview of how the **messages** package works
 
 ## Component Relationship
