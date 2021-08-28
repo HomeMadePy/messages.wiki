@@ -16,21 +16,14 @@ TelegramBot(**from_**=None, **auth**=None, **chat_id**=None, **to**=None, **subj
 * **params**: (dict) [optional] additional attributes to add to message,
             i.e. parse_mode (HTML or Markdown, see API for information
             on which attributes are possible.
-* **profile**: (str) [optional] use a separate account profile specified by name, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
-* **save**: (bool) [optional] save pertinent values in the messages config file,
-            such as from_, chat_id, bot_token (encrypted keyring) to make
-            sending messages faster, see [Configuration](https://github.com/trp07/messages/wiki/Configuration)
-    * params saved: **bot_token**, **chat_id**
 * **verbose**: (bool) [optional] print verbose output.
 
 
 ## Usage
-After instantiating a TelegramBot object, using the API above, the following two methods can be used to send the message:
+After instantiating a TelegramBot object, using the API above, the following method can be used to send the message:
 * **send()**: sends the message **synchronously**.
-* **send_async()**: sends the message **asynchronously**.
 
 ## Example
-### Example _**before**_ Configuring/Saving a profile, see [Configure](https://github.com/trp07/messages/wiki/Configuration)
 
 ### Script/REPL
 ```python
@@ -41,42 +34,12 @@ After instantiating a TelegramBot object, using the API above, the following two
             chat_id='12345678',
             body=msg,
             attachments=['https://url1.com/picture.gif', 'https://url2.com/file.pdf'],
-            profile='myProfileName',
-            save=True
         )
 >>>
->>> t.send()        # send synchronously
->>> t.send_async()  # send asynchronously
+>>> t.send()       
 Message sent...
 ```
 
-### Example _**after**_ Configuring/Saving a profile, see [Configure](https://github.com/trp07/messages/wiki/Configuration)
-
-### Script/REPL
-
-```python
->>> from messages import TelegramBot
->>> msg = 'Hello,\n\tTry this new package called MESSAGES!'
->>> t = TelegramBot(
-            body=msg,
-            attachments=['https://url1.com/picture.gif', 'https://url2.com/file.pdf'],
-            profile='myProfileName'
-        )
->>>
->>> t.send()        # send synchronously
->>> t.send_async()  # send asynchronously
-Message sent...
-```
-
-### CLI
-```shell
-$ messages telegrambot \
--m 'Hello,\n\tTry this new package called MESSAGES!' \
--a 'https://url1.com/picture.gif' \
--a 'https://url2.com/file.pdf' \
--P myProfileName
-Message sent...
-```
 
 ## Telegram API
 * See the [Telegram API](https://core.telegram.org/bots) documentation for more information
@@ -85,8 +48,7 @@ Message sent...
 * To find the **chat_id** param, initiate a chat via a standard telegram client with the bot account, then you can use the **get_chat_id** method:
 ```python
 >>> from messages import TelegramBot
->>> t = TelegramBot(auth='ABCD:1234')      # if not already configured
->>> t = TelegramBot(profile='yourProfileName')  # if already configured
+>>> t = TelegramBot(auth='ABCD:1234')    
 >>> t.get_chat_id('@yourUserName')
 1234567
 ```
