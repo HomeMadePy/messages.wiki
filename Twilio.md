@@ -20,12 +20,13 @@ After instantiating a Twilio object, using the API above, the following method c
 ### Script/REPL
 ```python
 >>> from messages import Twilio
->>> t = Twilio(from_='+16195553232',
+>>> t = Twilio(
+              from_='+16195553232',
               to='+16198675309',
               auth=('ACjfkldjl', 'asdjfklsdfianfd'), 
               body='TestMessage', 
               attachments='https://imgs.xkcd.com/comics/python.png', 
-)
+        )
 >>> t.send()         
 Message sent...
 ```
