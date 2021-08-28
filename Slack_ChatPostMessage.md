@@ -2,7 +2,7 @@ The **slack** module provides an easy and intuitive interface to construct and s
 
 ## SlackPost API
 SlackPost(**from_**=None, **auth**=None, **channel**=None, **body**='', **attachments**=None, 
-             **params**=None, **profile**=None, **save**=False, **verbose**=False)
+             **params**=None, **verbose**=False)
 
 * **from_**: (str) [optional] The name/username/nickname the message will originate from, i.e. 'The Boss'
 * **auth**: (str) authorization token with the required scopes.  **Required** if not pulling auth from config file.  **Not required** if using saved auth in config file.
