@@ -27,7 +27,8 @@ After instantiating an Email object, using the API above, the following method c
 ### Script/REPL
 ```python
 >>> from messages import Email
->>> e = Email(from_='me@here.com',
+>>> e = Email(
+              from_='me@here.com',
               to='you@there.com',
               server='smtp.there.com',
               port=465,
@@ -35,7 +36,7 @@ After instantiating an Email object, using the API above, the following method c
               subject='Message 1', 
               body='This is an email message!',
               attachments=['./file1.txt', '~/home/usr/file2.pdf']
-)
+         )
 >>> e.send()          
 Message sent...
 ```
