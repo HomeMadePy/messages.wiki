@@ -2,7 +2,7 @@ The **text** module provides an easy and intuitive interface to construct and se
 
 ## Twilio API
 Twilio(**from_**=None, **to**=None, **auth**=None,
-      **body**='', **attachments**=None, **profile**=None, **save**=False, **verbose**=False)
+      **body**='', **attachments**=None, **verbose**=False)
 
 * **from_**: (str) The phone number the message will originate from, i.e. '+16195553232'.  **Required** if not pulling phone number from config file.  **Not required** if using saved phone number in config file.
 * **to**: (str) [required] The destination phone number.
