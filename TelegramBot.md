@@ -2,7 +2,7 @@ The **telegram** module provides an easy and intuitive interface to construct an
 
 ## TelegramBot API
 TelegramBot(**from_**=None, **auth**=None, **chat_id**=None, **to**=None, **subject**=None,
-            **body**="", **attachments**=None, **params**=None, **profile**=None, **save**=False, **verbose**=False)
+            **body**="", **attachments**=None, **params**=None,**verbose**=False)
 
 * **from_**: (str) [optional] arg to specify who message is from.
 * **auth**: (str) auth token for bot.  **Required** if not pulling auth from config file.  **Not required** if using saved auth in config file.
