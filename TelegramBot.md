@@ -5,7 +5,7 @@ TelegramBot(**from_**=None, **auth**=None, **chat_id**=None, **to**=None, **subj
             **body**="", **attachments**=None, **params**=None,**verbose**=False)
 
 * **from_**: (str) [optional] arg to specify who message is from.
-* **auth**: (str) auth token for bot.  **Required** if not pulling auth from config file.  **Not required** if using saved auth in config file.
+* **auth**: (str) auth token for bot.  May use environment variables to pull auth credentials or whatever means you feel necessary.
 * **chat_id**: (str) chat_id for already-intiated chat.  Integer represented
    as a string.  Recipient must have already initiated chat at some point in the past 
    for bot to send message.
@@ -21,7 +21,7 @@ TelegramBot(**from_**=None, **auth**=None, **chat_id**=None, **to**=None, **subj
 
 ## Usage
 After instantiating a TelegramBot object, using the API above, the following method can be used to send the message:
-* **send()**: sends the message **synchronously**.
+* **send()**: sends the message synchronously
 
 ## Example
 
