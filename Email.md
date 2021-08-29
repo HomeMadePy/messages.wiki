@@ -5,11 +5,11 @@ Email(**from_**=None, **to**=None, **server**=None, **port**=None,
       **auth**=None, **cc**=None, **bcc**=None, **subject**="", **body**="", 
       **attachments**=None, **verbose**=False)
 
-* **from_**: (str) The email address the message will originate from, i.e. 'me@here.com'.  **Required** if not pulling address from config file.  **Not required** if using saved address in config file.
+* **from_**: (str) The email address the message will originate from, i.e. 'me@here.com'.
 * **to**: (str or list) [required unless 'cc' or 'bcc' param set] A single or list of email addresses as the primary recipients, i.e. 'you@there.com' or ['him@there.com', 'her@there.com']
-* **server**: (str) The email server url, i.e. 'smtp.gmail.com'.  This may be left blank, as the **get_server** method does a guess at the server's name and port.  **Required** if not pulling server from config file.  **Not required** if using saved server in config file.
-* **port**: (int) The email server url's listening port, i.e. 465.  This may be left blank, as the **get_server** method does a guess at the server's name and port.  **Required** if not pulling port from config file.  **Not required** if using saved port in config file.
-* **auth**: (str) The **from_** email addresses password.  There is currently no support for two factor authentication.  When stored via the [configuration](https://github.com/trp07/messages/wiki/Configuration) feature, it is stored in the system's keyring backend -- not in a plaintext config file.  **Required** if not pulling password from config file.  **Not required** if using saved (encrypted) password in config file.
+* **server**: (str) The email server url, i.e. 'smtp.gmail.com'.  This may be left blank, as the **get_server** method does a guess at the server's name and port.  
+* **port**: (int) The email server url's listening port, i.e. 465.  This may be left blank, as the **get_server** method does a guess at the server's name and port.  
+* **auth**: (str) The **from_** email addresses password.  There is currently no support for two factor authentication.  May use environment variables to pull auth credentials or whatever means you feel necessary.
 * **cc**: (str or list) [optional] A single or list of email addresses to carbon-copy.  See **to** for examples.
 * **bcc**: (str or list) [optional] A single or list of email addresses to blind carbon-copy.  See **to** for examples.
 * **subject**: (str) [optional] The email message subject line.
@@ -20,7 +20,7 @@ Email(**from_**=None, **to**=None, **server**=None, **port**=None,
 
 ## Usage
 After instantiating an Email object, using the API above, the following method can be used to send the message:
-* **send()**: sends the message **synchronously**.
+* **send()**: sends the message synchronously
 
 ## Example
 
