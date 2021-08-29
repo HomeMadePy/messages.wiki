@@ -4,16 +4,16 @@ The **whatsapp** module provides an easy and intuitive interface to construct an
 WhatsApp(**from_**=None, **to**=None, **auth**=None,
       **body**='', **attachments**=None, **verbose**=False)
 
-* **from_**: (str) The phone number the message will originate from, i.e. '+16195553232'.  **Required** if not pulling phone number from config file.  **Not required** if using saved phone number in config file.
+* **from_**: (str) The phone number the message will originate from, i.e. '+16195553232'. 
 * **to**: (str) [required] The destination phone number.
 * **body**: (str) [optional] The body text of the message to send.  Use body text from a **file** by setting body=file.read().
-* **auth**: (list or tuple) Twilio api credentials: (acct_sid, auth_token).  **Required** if not pulling auth from config file.  **Not required** if using saved auth in config file.
+* **auth**: (list or tuple) Twilio api credentials: (acct_sid, auth_token).  May use environment variables to pull auth credentials or whatever means you feel necessary.
 * **attachments**: (str) [optional] a url, who's content you wish to attach in the message, such as a url for a picture.
 * **verbose**: (bool) [optional] print verbose output.
 
 ## Usage
 After instantiating a WhatsApp object, using the API above, the following method can be used to send the message:
-* **send()**: sends the message **synchronously**
+* **send()**: sends the message synchronously
 
 ## Example 
 
