@@ -7,7 +7,7 @@
   * Message Types:
     * [Email](https://github.com/trp07/messages/wiki/Email)
     * [Telegram Bot](https://github.com/trp07/messages/wiki/TelegramBot)
-    * [Twilio](https://github.com/trp07/messages/wiki/Twilio)
+    * [Text (Twilio)](https://github.com/trp07/messages/wiki/Twilio)
     * [Slack](https://github.com/trp07/messages/wiki/Slack)
       * [Webhook](https://github.com/trp07/messages/wiki/Slack_IncomingWebhook)
       * [postMessage](https://github.com/trp07/messages/wiki/Slack_ChatPostMessage)
