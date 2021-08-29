@@ -5,7 +5,7 @@ SlackWebhook(**from_**=None, **auth**=None, **body**='', **attachments**=None,
              **params**=None, **verbose**=False)
 
 * **from_**: (str) [optional] The name/username/nickname the message will originate from, i.e. 'The Boss'
-* **auth**: (str) webhook url for installed slack app.  See [API](https://api.slack.com/incoming-webhooks) documentation.  **Required** if not pulling auth from config file.  **Not required** if using saved auth in config file.
+* **auth**: (str) webhook url for installed slack app.  See [API](https://api.slack.com/incoming-webhooks) documentation.  May use environment variables to pull auth credentials or whatever means you feel necessary.
 * **body**: (str) [optional] The body text of the message to send.  Use body text from a **file** by setting body=file.read().
 * **attachments**: (str or list) [optional] a url, or list of urls who's content you wish to attach in the message, such as a url for a picture.
 * **params**: (dict) [optional] additional attributes to add to each attachment, i.e. author_name, title, text, etc., see [API](https://api.slack.com/incoming-webhooks) for information on which attributes are possible.
@@ -13,7 +13,7 @@ SlackWebhook(**from_**=None, **auth**=None, **body**='', **attachments**=None,
 
 ## Usage
 After instantiating a SlackWebhook object, using the API above, the following method can be used to send the message:
-* **send()**: sends the message **synchronously**
+* **send()**: sends the message synchronously
 
 ## Example
 
