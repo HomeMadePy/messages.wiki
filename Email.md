@@ -30,8 +30,6 @@ After instantiating an Email object, using the API above, the following method c
 >>> e = Email(
               from_='me@here.com',
               to='you@there.com',
-              server='smtp.there.com',
-              port=465,
               auth='P@ssw0rd',
               subject='Message 1', 
               body='This is an email message!',
